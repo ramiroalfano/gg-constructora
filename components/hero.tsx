@@ -16,10 +16,9 @@ export function Hero() {
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
-          <h1 className="text-5xl md:text-7xl font-bold mb-6 text-balance">Construyendo el Futuro, Hoy</h1>
+          <h1 className="text-5xl md:text-7xl font-bold mb-6 text-balance">Somos lo que hacemos para transformar lo que somos</h1>
           <p className="text-xl md:text-2xl mb-8 text-primary-foreground/90 text-pretty">
-            Empresa constructora líder con más de 25 años de experiencia en proyectos residenciales, comerciales e
-            industriales de alta calidad.
+            ofrecemos soluciones para la ingeniería. nos avalan mas de 15 años de experiencia
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="group bg-cyan-500 hover:bg-cyan-600 text-black">

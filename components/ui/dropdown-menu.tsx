@@ -21,11 +21,17 @@ function DropdownMenuPortal({
 }
 
 function DropdownMenuTrigger({
+  className,
   ...props
-}: React.ComponentProps<typeof DropdownMenuPrimitive.Trigger>) {
+}: React.ComponentProps<typeof DropdownMenuPrimitive.Trigger> & { className?: string }) {
   return (
     <DropdownMenuPrimitive.Trigger
       data-slot="dropdown-menu-trigger"
+      className={cn(
+        // make background transparent by default and use a darker bg on hover
+        'bg-transparent hover:bg-black/95 transition-colors',
+        className,
+      )}
       {...props}
     />
   )

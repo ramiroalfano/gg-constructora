@@ -1,6 +1,7 @@
 "use client"
 
 import { useState } from "react"
+import { usePathname } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu"
 import { Menu, X, ChevronDown } from "lucide-react"
@@ -9,13 +10,19 @@ import Link from "next/link"
 
 export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const pathname = usePathname()
+  
+  // Show Hytter logo on home-hytter page
+  const isHytterPage = pathname === "/home-hytter"
+  const logoSrc = isHytterPage ? "/images/logohy.png" : "/images/logo.png"
+  const logoAlt = isHytterPage ? "Logo Hytter" : "ProBuild Logo"
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-black/95 backdrop-blur-sm border-b border-gray-800">
       <div className="container mx-auto py-4 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3 pl-4 cursor-pointer hover:opacity-80 transition-opacity">
-          <Image src="/images/logo.png" alt="ProBuild Logo" width={50} height={50} className="object-contain" />
-          <span className="font-bold text-xl text-[rgba(0,184,219,1)]">Guadalupe Group S.A</span>
+          <Image src={logoSrc} alt={logoAlt} width={50} height={50} className="object-contain" />
+          <span className="font-bold text-xl text-[rgba(0,184,219,1)]">{isHytterPage ? "Home Hytter" : "Guadalupe Group S.A"}</span>
         </Link>
 
         <nav className="hidden md:flex items-center gap-8">
@@ -28,7 +35,7 @@ export function Header() {
               Nosotros
               <ChevronDown className="w-4 h-4" />
             </DropdownMenuTrigger>
-            <DropdownMenuContent className="bg-black/95 backdrop-blur-sm border-gray-800 text-white">
+            <DropdownMenuContent className="bg-black/95 backdrop-blur-sm border-black text-white">
               <DropdownMenuItem asChild>
                 <Link href="/home-hytter" className="cursor-pointer">
                   Home Hytter

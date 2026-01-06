@@ -15,13 +15,8 @@ export function About() {
     },
     {
       icon: Award,
-      number: "25+",
+      number: "15+",
       label: "Años de Experiencia",
-    },
-    {
-      icon: TrendingUp,
-      number: "98%",
-      label: "Satisfacción Cliente",
     },
   ]
 
@@ -31,8 +26,8 @@ export function About() {
         <div className="max-w-3xl mx-auto text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-balance">Excelencia en Construcción</h2>
           <p className="text-lg text-muted-foreground text-pretty">
-            En ProBuild, transformamos ideas en realidades construidas. Nuestro compromiso con la calidad, innovación y
-            cumplimiento de plazos nos posiciona como líderes en la industria de la construcción.
+            somos una empresa de construccion dedicada a la obra civil con mas de 15 años de experiencia que avalan nuestra calidad y eficacia
+Servicios o productos principales: obras civiles, montajes industriales, obras electromecanicas y galpones
           </p>
         </div>
 
@@ -55,8 +50,7 @@ export function About() {
           <div>
             <h3 className="text-3xl font-bold mb-4">Nuestra Misión</h3>
             <p className="text-muted-foreground mb-4">
-              Desarrollar proyectos de construcción que superen las expectativas de nuestros clientes, utilizando
-              tecnología de vanguardia y procesos sostenibles.
+              Utilizar la mejor calidad en los materiales de construccion, eficiencia, responsabilidad y confianza
             </p>
             <h3 className="text-3xl font-bold mb-4 mt-8">Nuestra Visión</h3>
             <p className="text-muted-foreground">
@@ -65,7 +59,7 @@ export function About() {
             </p>
           </div>
           <div className="relative h-96 rounded-lg overflow-hidden">
-            <img src="/professional-construction-team-at-modern-building-.jpg" alt="Equipo de construcción" className="w-full h-full object-cover" />
+            <img src="/us.jpeg" alt="Equipo de construcción" className="w-full h-full object-cover" />
           </div>
         </div>
       </div>
