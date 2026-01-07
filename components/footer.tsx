@@ -1,4 +1,5 @@
 import { Facebook, Instagram, Linkedin, Twitter } from "lucide-react"
+import Image from "next/image"
 
 export function Footer() {
   return (
@@ -40,26 +41,28 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="font-semibold mb-4">Proyectos</h4>
+            <h4 className="font-semibold mb-4">Nosotros</h4>
             <ul className="space-y-2 text-sm text-primary-foreground/80">
               <li>
-                <a href="#realizados" className="hover:text-primary-foreground transition-colors">
-                  Realizados
+                <a href="#realizados" className="hover:text-primary-foreground transition-colors flex items-center gap-2">
+                  <Image src="/images/logohy.png" alt="Hytter Logo" width={24} height={24} className="object-contain" />
+                  Hytter
                 </a>
               </li>
               <li>
-                <a href="#futuros" className="hover:text-primary-foreground transition-colors">
-                  En Desarrollo
+                <a href="#futuros" className="hover:text-primary-foreground transition-colors flex items-center gap-2">
+                  <Image src="/images/logoeu2.png" alt="Euroenergia Logo" width={24} height={24} className="object-contain" />
+                  Euroenergia
                 </a>
               </li>
               <li>
                 <a href="#" className="hover:text-primary-foreground transition-colors">
-                  Residencial
+                  Cabañas
                 </a>
               </li>
               <li>
                 <a href="#" className="hover:text-primary-foreground transition-colors">
-                  Comercial
+                  Servicios
                 </a>
               </li>
             </ul>

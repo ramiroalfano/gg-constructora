@@ -38,7 +38,7 @@ export function Header() {
         <Link href="/" className="flex items-center gap-3 pl-4 cursor-pointer hover:opacity-80 transition-opacity">
           <Image src={logoSrc || "/placeholder.svg"} alt={logoAlt} width={50} height={50} className="object-contain" />
           <span className="font-bold text-base" style={{ color: brandColor }}>
-            {isHytterPage ? "Hytter" : isEuroenergiaPage ? "Euroenergia" : "Guadalupe Group S.A"}
+            {isHytterPage ? "" : isEuroenergiaPage ? "" : "Guadalupe Group S.A"}
           </span>
         </Link>
 
@@ -57,7 +57,7 @@ export function Header() {
             <DropdownMenuContent className="bg-black/95 backdrop-blur-sm border-black text-white">
               <DropdownMenuItem asChild>
                 <Link href="/home-hytter" className="cursor-pointer">
-                  Home Hytter
+                  Hytter
                 </Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
@@ -67,7 +67,7 @@ export function Header() {
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
                 <Link href="/home-euroenergia" className="cursor-pointer">
-                  Home Euroenergia
+                  Euroenergia
                 </Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
