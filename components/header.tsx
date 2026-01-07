@@ -11,27 +11,46 @@ import Link from "next/link"
 export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const pathname = usePathname()
-  
-  // Show Hytter logo on home-hytter page
+
   const isHytterPage = pathname === "/home-hytter"
-  const logoSrc = isHytterPage ? "/images/logohy.png" : "/images/logo.png"
-  const logoAlt = isHytterPage ? "Logo Hytter" : "ProBuild Logo"
+  const isEuroenergiaPage = pathname === "/home-euroenergia"
+
+  const logoSrc = isHytterPage ? "/images/logohy2.png" : isEuroenergiaPage ? "/images/logoeu2.jpg" : "/images/logo.png"
+  const logoAlt = isHytterPage ? "Logo Hytter" : isEuroenergiaPage ? "Logo Euroenergia" : "ProBuild Logo"
+
+  // Color schemes for different pages
+  const brandColor = isHytterPage
+    ? "rgba(251,180,18,1)"
+    : isEuroenergiaPage
+      ? "rgba(134,239,172,1)"
+      : "rgba(11,190,240,1)"
+  const hoverColor = isHytterPage ? "text-[rgba(251,180,18,1)]" : isEuroenergiaPage ? "text-green-300" : "text-cyan-400"
+  const buttonBg = isHytterPage ? "bg-[rgba(251,180,18,1)]" : isEuroenergiaPage ? "bg-green-400" : "bg-cyan-500"
+  const buttonHover = isHytterPage
+    ? "hover:bg-[rgba(251,180,18,0.8)]"
+    : isEuroenergiaPage
+      ? "hover:bg-green-500"
+      : "hover:bg-cyan-600"
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-black/95 backdrop-blur-sm border-b border-gray-800">
       <div className="container mx-auto py-4 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3 pl-4 cursor-pointer hover:opacity-80 transition-opacity">
-          <Image src={logoSrc} alt={logoAlt} width={50} height={50} className="object-contain" />
-          <span className="font-bold text-xl text-[rgba(0,184,219,1)]">{isHytterPage ? "Home Hytter" : "Guadalupe Group S.A"}</span>
+          <Image src={logoSrc || "/placeholder.svg"} alt={logoAlt} width={50} height={50} className="object-contain" />
+          <span className="font-bold text-base" style={{ color: brandColor }}>
+            {isHytterPage ? "Home Hytter" : isEuroenergiaPage ? "Home Euroenergia" : "Guadalupe Group S.A"}
+          </span>
         </Link>
 
         <nav className="hidden md:flex items-center gap-8">
-          <Link href="/" className="text-sm text-gray-300 hover:text-cyan-400 transition-colors">
+          <Link href="/" className={`text-sm text-gray-300 hover:${hoverColor} transition-colors`}>
             Inicio
           </Link>
 
           <DropdownMenu>
-            <DropdownMenuTrigger className="flex items-center gap-1 text-sm text-gray-300 hover:text-cyan-400 transition-colors outline-none">
+            <DropdownMenuTrigger
+              className={`flex items-center gap-1 text-sm text-gray-300 hover:${hoverColor} transition-colors outline-none`}
+            >
               Nosotros
               <ChevronDown className="w-4 h-4" />
             </DropdownMenuTrigger>
@@ -59,13 +78,13 @@ export function Header() {
             </DropdownMenuContent>
           </DropdownMenu>
 
-          <Link href="#contacto" className="text-sm text-gray-300 hover:text-cyan-400 transition-colors">
+          <Link href="#contacto" className={`text-sm text-gray-300 hover:${hoverColor} transition-colors`}>
             Contacto
           </Link>
         </nav>
 
         <div className="pr-4">
-          <Button className="hidden md:flex rounded-3xl bg-cyan-500 hover:bg-cyan-600 text-black" size="sm">
+          <Button className={`hidden md:flex rounded-3xl ${buttonBg} ${buttonHover} text-black`} size="sm">
             Cotizar Proyecto
           </Button>
         </div>
@@ -81,7 +100,7 @@ export function Header() {
           <div className="container mx-auto px-4 py-4 flex flex-col gap-4">
             <Link
               href="/"
-              className="text-sm text-gray-300 hover:text-cyan-400 transition-colors"
+              className={`text-sm text-gray-300 hover:${hoverColor} transition-colors`}
               onClick={() => setIsMenuOpen(false)}
             >
               Inicio
@@ -91,28 +110,28 @@ export function Header() {
               <span className="text-sm text-gray-400 font-semibold">Nosotros:</span>
               <Link
                 href="/home-hytter"
-                className="text-sm text-gray-300 hover:text-cyan-400 transition-colors pl-2"
+                className={`text-sm text-gray-300 hover:${hoverColor} transition-colors pl-2`}
                 onClick={() => setIsMenuOpen(false)}
               >
                 Home Hytter
               </Link>
               <Link
                 href="/cabanas"
-                className="text-sm text-gray-300 hover:text-cyan-400 transition-colors pl-2"
+                className={`text-sm text-gray-300 hover:${hoverColor} transition-colors pl-2`}
                 onClick={() => setIsMenuOpen(false)}
               >
                 Cabañas
               </Link>
               <Link
                 href="/home-euroenergia"
-                className="text-sm text-gray-300 hover:text-cyan-400 transition-colors pl-2"
+                className={`text-sm text-gray-300 hover:${hoverColor} transition-colors pl-2`}
                 onClick={() => setIsMenuOpen(false)}
               >
                 Home Euroenergia
               </Link>
               <Link
                 href="/servicios"
-                className="text-sm text-gray-300 hover:text-cyan-400 transition-colors pl-2"
+                className={`text-sm text-gray-300 hover:${hoverColor} transition-colors pl-2`}
                 onClick={() => setIsMenuOpen(false)}
               >
                 Servicios
@@ -121,12 +140,12 @@ export function Header() {
 
             <Link
               href="#contacto"
-              className="text-sm text-gray-300 hover:text-cyan-400 transition-colors"
+              className={`text-sm text-gray-300 hover:${hoverColor} transition-colors`}
               onClick={() => setIsMenuOpen(false)}
             >
               Contacto
             </Link>
-            <Button size="sm" className="w-full bg-cyan-500 hover:bg-cyan-600 text-black">
+            <Button size="sm" className={`w-full ${buttonBg} ${buttonHover} text-black`}>
               Cotizar Proyecto
             </Button>
           </div>

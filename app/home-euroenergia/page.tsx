@@ -42,17 +42,30 @@ export default function HomeEuroenergiaPage() {
     <div className="min-h-screen bg-background">
       <Header />
 
-      {/* Hero Section */}
-      <section className="pt-32 pb-16 bg-gradient-to-b from-black to-background">
-        <div className="container mx-auto px-4">
+      <section className="relative min-h-[600px] pt-32 pb-16 flex items-center">
+        {/* Background Image */}
+        <div
+          className="absolute inset-0 z-0"
+          style={{
+            backgroundImage: "url('/images/euroenergia-banner.jpeg')",
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+            backgroundRepeat: "no-repeat",
+          }}
+        />
+        {/* Gradient Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80 z-0" />
+
+        {/* Content Container */}
+        <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
-            <Badge className="mb-4 bg-cyan-500 text-black">Energía Renovable</Badge>
+            <Badge className="mb-4 bg-green-400 text-black">Energía Renovable</Badge>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-balance">Home Euroenergia</h1>
             <p className="text-xl text-muted-foreground mb-8 text-pretty">
               Transforma tu hogar con energía solar de tecnología europea. Independencia energética con la más alta
               eficiencia y calidad del mercado.
             </p>
-            <Button size="lg" className="bg-cyan-500 hover:bg-cyan-600 text-black rounded-full">
+            <Button size="lg" className="bg-green-400 hover:bg-green-500 text-black rounded-full">
               Calcular Mi Ahorro
             </Button>
           </div>
@@ -68,7 +81,7 @@ export default function HomeEuroenergiaPage() {
               return (
                 <Card key={feature.title} className="border-border">
                   <CardContent className="pt-6">
-                    <Icon className="w-12 h-12 mb-4 text-cyan-400" />
+                    <Icon className="w-12 h-12 mb-4 text-green-400" />
                     <h3 className="text-xl font-bold mb-2">{feature.title}</h3>
                     <p className="text-muted-foreground text-sm">{feature.description}</p>
                   </CardContent>
@@ -88,7 +101,7 @@ export default function HomeEuroenergiaPage() {
               <ul className="space-y-4">
                 {benefits.map((benefit) => (
                   <li key={benefit} className="flex items-start gap-3">
-                    <div className="w-6 h-6 rounded-full bg-cyan-500 flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-6 h-6 rounded-full bg-green-400 flex items-center justify-center flex-shrink-0 mt-1">
                       <svg className="w-4 h-4 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                       </svg>
@@ -112,7 +125,7 @@ export default function HomeEuroenergiaPage() {
       {/* CTA Section */}
       <section className="py-24">
         <div className="container mx-auto px-4">
-          <Card className="bg-gradient-to-r from-cyan-500 to-blue-500 border-0 text-black">
+          <Card className="bg-gradient-to-r from-green-500 to-emerald-500 border-0 text-black">
             <CardContent className="p-12 text-center">
               <h2 className="text-4xl font-bold mb-4">Empieza a Ahorrar Hoy</h2>
               <p className="text-lg mb-8 max-w-2xl mx-auto">

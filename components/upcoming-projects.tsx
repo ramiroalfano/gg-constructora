@@ -2,6 +2,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { MapPin, ArrowRight } from "lucide-react"
 import Link from "next/link"
+import Image from "next/image"
 
 export function UpcomingProjects() {
   const projects = [
@@ -65,9 +66,22 @@ export function UpcomingProjects() {
                     <Badge className="text-secondary-foreground bg-primary">{project.category}</Badge>
                   </div>
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
-                    <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-cyan-500 rounded-full p-3">
-                      <ArrowRight className="w-6 h-6 text-black" />
-                    </div>
+                    {project.title === "Home Hytter" ? (
+                      <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center gap-3 rounded-xl p-6 bg-card-foreground">
+                        <Image
+                          src="/images/logohy2.png"
+                          alt="Hytter Logo"
+                          width={120}
+                          height={40}
+                          className="object-contain"
+                        />
+                        <span className="text-[rgb(251,180,18)] font-semibold text-lg">Visita Hytter</span>
+                      </div>
+                    ) : (
+                      <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-cyan-500 rounded-full p-3">
+                        <ArrowRight className="w-6 h-6 text-black" />
+                      </div>
+                    )}
                   </div>
                 </div>
                 <CardContent className="p-6">
