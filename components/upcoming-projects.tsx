@@ -77,6 +77,17 @@ export function UpcomingProjects() {
                         />
                         <span className="text-[rgb(251,180,18)] font-semibold text-lg">Visita Hytter</span>
                       </div>
+                    ) : project.title === "Home Euroenergia" ? (
+                      <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center gap-3 rounded-xl p-6 bg-card-foreground">
+                        <Image
+                          src="/images/logoeu.png"
+                          alt="Euroenergia Logo"
+                          width={120}
+                          height={40}
+                          className="object-contain"
+                        />
+                        <span className="text-[#328251] font-semibold text-lg">Visita Euroenergia</span>
+                      </div>
                     ) : (
                       <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-cyan-500 rounded-full p-3">
                         <ArrowRight className="w-6 h-6 text-black" />

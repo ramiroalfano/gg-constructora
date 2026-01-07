@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Sun, Battery, Leaf, TrendingDown } from "lucide-react"
+import Image from "next/image"
 
 export default function HomeEuroenergiaPage() {
   const features = [
@@ -42,31 +43,34 @@ export default function HomeEuroenergiaPage() {
     <div className="min-h-screen bg-background">
       <Header />
 
-      <section className="relative min-h-[600px] pt-32 pb-16 flex items-center">
-        {/* Background Image */}
-        <div
-          className="absolute inset-0 z-0"
-          style={{
-            backgroundImage: "url('/images/euroenergia-banner.jpeg')",
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-            backgroundRepeat: "no-repeat",
-          }}
-        />
-        {/* Gradient Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80 z-0" />
+      <section className="relative w-full overflow-hidden h-screen">
+        {/* Full-screen banner that fills both width and height */}
+        <div className="absolute inset-0 w-full h-full top-0 z-0">
+          <Image
+            src="/images/bannereu2.jpg"
+            alt="Euroenergia Banner"
+            fill
+            priority
+            className="object-cover w-full h-full"
+          />
+        </div>
 
-        {/* Content Container */}
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-4xl mx-auto text-center">
+        {/* Gradient Overlay (darker to improve contrast) */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/70 to-black/85 z-10" />
+
+        {/* Content Container (centred, over the banner) */}
+        <div className="relative z-20 h-screen flex items-center">
+          <div className="max-w-4xl mx-auto text-center px-4">
             <Badge className="mb-4 bg-green-400 text-black">Energía Renovable</Badge>
-            <h1 className="text-5xl md:text-7xl font-bold mb-6 text-balance">Home Euroenergia</h1>
-            <p className="text-xl text-muted-foreground mb-8 text-pretty">
-              Transforma tu hogar con energía solar de tecnología europea. Independencia energética con la más alta
-              eficiencia y calidad del mercado.
+            {/* Replace title text with logo image */}
+            <div className="mb-6 flex justify-center">
+              <Image src="/images/logoeu.png" alt="Logo Euroenergia" width={360} height={120} className="object-contain" priority />
+            </div>
+            <p className="text-xl text-white mb-8 text-pretty">
+              impulsados por el sol, movidos por el viento
             </p>
-            <Button size="lg" className="bg-green-400 hover:bg-green-500 text-black rounded-full">
-              Calcular Mi Ahorro
+            <Button size="lg" className="bg-[#328251] hover:bg-[#27613f] text-black rounded-full">
+              mas informacion 
             </Button>
           </div>
         </div>
