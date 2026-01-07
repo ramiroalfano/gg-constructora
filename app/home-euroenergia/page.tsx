@@ -3,40 +3,32 @@ import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Sun, Battery, Leaf, TrendingDown } from "lucide-react"
+import { Sun, Wind } from "lucide-react"
 import Image from "next/image"
 
 export default function HomeEuroenergiaPage() {
-  const features = [
+  const services = [
     {
       icon: Sun,
-      title: "Energía Solar",
-      description: "Paneles fotovoltaicos de última generación europea",
+      title: "Energía Fotovoltaica",
+      description:
+        "Diseñamos y ejecutamos sistemas de captación solar de vanguardia, desde soluciones de autoconsumo industrial hasta la implementación de infraestructuras para inyección a red.",
     },
     {
-      icon: Battery,
-      title: "Almacenamiento",
-      description: "Sistemas de baterías para energía 24/7",
-    },
-    {
-      icon: Leaf,
-      title: "Cero Emisiones",
-      description: "Contribuye al cuidado del medio ambiente",
-    },
-    {
-      icon: TrendingDown,
-      title: "Ahorro Garantizado",
-      description: "Reduce tu factura eléctrica hasta un 90%",
+      icon: Wind,
+      title: "Energía Eólica",
+      description:
+        "Desarrollamos y montamos artefactos de generación eólica adaptados a diversos regímenes de viento, asegurando la máxima durabilidad y rendimiento mecánico.",
     },
   ]
 
   const benefits = [
-    "Independencia energética",
-    "Tecnología europea certificada",
-    "Instalación profesional garantizada",
-    "Mantenimiento y soporte técnico",
-    "Financiamiento disponible",
-    "Retorno de inversión en 3-5 años",
+    "Reducción significativa en los costos de electricidad",
+    "Sistemas diseñados para maximizar la producción energética",
+    "Tecnología de alta calidad y componentes certificados",
+    "Durabilidad y alto rendimiento garantizado",
+    "Soluciones adaptadas a las necesidades de cada cliente",
+    "Soporte técnico especializado",
   ]
 
   return (
@@ -64,30 +56,40 @@ export default function HomeEuroenergiaPage() {
             <Badge className="mb-4 bg-green-400 text-black">Energía Renovable</Badge>
             {/* Replace title text with logo image */}
             <div className="mb-6 flex justify-center">
-              <Image src="/images/logoeu.png" alt="Logo Euroenergia" width={360} height={120} className="object-contain" priority />
+              <Image
+                src="/images/logoeu.png"
+                alt="Logo Euroenergia"
+                width={360}
+                height={120}
+                className="object-contain"
+                priority
+              />
             </div>
-            <p className="text-xl text-white mb-8 text-pretty">
-              impulsados por el sol, movidos por el viento
-            </p>
-            <Button size="lg" className="bg-[#328251] hover:bg-[#27613f] text-black rounded-full">
-              mas informacion 
+            <p className="text-xl text-white mb-8 text-pretty">Impulsados por el sol, movidos por el viento</p>
+            <Button size="lg" className="bg-green-400 hover:bg-green-500 text-black rounded-full">
+              Más Información
             </Button>
           </div>
         </div>
       </section>
 
-      {/* Features Section */}
       <section className="py-24">
         <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {features.map((feature) => {
-              const Icon = feature.icon
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">Nuestros Servicios</h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              Soluciones energéticas renovables diseñadas para maximizar eficiencia y rendimiento
+            </p>
+          </div>
+          <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            {services.map((service) => {
+              const Icon = service.icon
               return (
-                <Card key={feature.title} className="border-border">
+                <Card key={service.title} className="border-border hover:border-green-400 transition-colors">
                   <CardContent className="pt-6">
                     <Icon className="w-12 h-12 mb-4 text-green-400" />
-                    <h3 className="text-xl font-bold mb-2">{feature.title}</h3>
-                    <p className="text-muted-foreground text-sm">{feature.description}</p>
+                    <h3 className="text-2xl font-bold mb-3">{service.title}</h3>
+                    <p className="text-muted-foreground leading-relaxed">{service.description}</p>
                   </CardContent>
                 </Card>
               )
@@ -96,12 +98,16 @@ export default function HomeEuroenergiaPage() {
         </div>
       </section>
 
-      {/* Benefits Section */}
       <section className="py-24 bg-muted/30">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-4xl font-bold mb-6">¿Por Qué Elegir Euroenergia?</h2>
+              <h2 className="text-4xl font-bold mb-6">Beneficios</h2>
+              <p className="text-lg text-muted-foreground mb-8">
+                La reducción significativa en los costos de electricidad, ya que nuestros sistemas están diseñados para
+                maximizar la producción energética según las necesidades reales de cada cliente. Además, trabajamos con
+                tecnología de alta calidad y componentes certificados, lo que garantiza durabilidad y alto rendimiento.
+              </p>
               <ul className="space-y-4">
                 {benefits.map((benefit) => (
                   <li key={benefit} className="flex items-start gap-3">
@@ -117,7 +123,7 @@ export default function HomeEuroenergiaPage() {
             </div>
             <div className="relative h-96 rounded-lg overflow-hidden">
               <img
-                src="/images/sectors/residential-sector.png"
+                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/be601da691b22ffb6e57dd9cb30dd719-VJIhD79c0rSzfoXe94jO6D9PF4BysK.jpg"
                 alt="Casa con paneles solares"
                 className="w-full h-full object-cover"
               />
@@ -133,7 +139,7 @@ export default function HomeEuroenergiaPage() {
             <CardContent className="p-12 text-center">
               <h2 className="text-4xl font-bold mb-4">Empieza a Ahorrar Hoy</h2>
               <p className="text-lg mb-8 max-w-2xl mx-auto">
-                Obtén una evaluación gratuita y descubre cuánto puedes ahorrar con energía solar
+                Obtén una evaluación gratuita y descubre cuánto puedes ahorrar con energía renovable
               </p>
               <Button size="lg" variant="outline" className="bg-white text-black hover:bg-gray-100">
                 Agendar Evaluación Gratuita
