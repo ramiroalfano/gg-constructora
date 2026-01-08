@@ -1,10 +1,7 @@
 "use client"
 
-import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
-import { Input } from "@/components/ui/input"
-import { Textarea } from "@/components/ui/textarea"
-import { Mail, Phone, MapPin } from "lucide-react"
+import { Mail, Phone, MapPin, Clock, Building } from "lucide-react"
 
 export function Contact() {
   return (
@@ -18,111 +15,101 @@ export function Contact() {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
-          <Card>
-            <CardContent className="p-8">
-              <form className="space-y-6">
-                <div className="grid sm:grid-cols-2 gap-4">
-                  <div>
-                    <label htmlFor="name" className="block text-sm font-medium mb-2">
-                      Nombre
-                    </label>
-                    <Input id="name" placeholder="Juan Pérez" />
-                  </div>
-                  <div>
-                    <label htmlFor="company" className="block text-sm font-medium mb-2">
-                      Empresa
-                    </label>
-                    <Input id="company" placeholder="Mi Empresa S.A." />
-                  </div>
-                </div>
-
-                <div>
-                  <label htmlFor="email" className="block text-sm font-medium mb-2">
-                    Email
-                  </label>
-                  <Input id="email" type="email" placeholder="juan@ejemplo.com" />
-                </div>
-
-                <div>
-                  <label htmlFor="phone" className="block text-sm font-medium mb-2">
-                    Teléfono
-                  </label>
-                  <Input id="phone" type="tel" placeholder="+123 456 7890" />
-                </div>
-
-                <div>
-                  <label htmlFor="message" className="block text-sm font-medium mb-2">
-                    Mensaje
-                  </label>
-                  <Textarea id="message" placeholder="Cuéntanos sobre tu proyecto..." rows={5} />
-                </div>
-
-                <Button type="submit" size="lg" className="w-full">
-                  Enviar Mensaje
-                </Button>
-              </form>
-            </CardContent>
-          </Card>
-
-          <div className="space-y-6">
-            <div>
-              <h3 className="text-2xl font-bold mb-6">Información de Contacto</h3>
-              <div className="space-y-4">
+        <div className="max-w-4xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-8">
+            <Card className="shadow-lg">
+              <CardContent className="p-8">
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center flex-shrink-0">
-                    <MapPin className="w-6 h-6 text-secondary" />
+                  <div className="w-14 h-14 rounded-full bg-cyan-500/10 flex items-center justify-center flex-shrink-0">
+                    <MapPin className="w-7 h-7 text-cyan-500" />
                   </div>
                   <div>
-                    <div className="font-semibold mb-1">Dirección</div>
-                    <div className="text-muted-foreground">
+                    <div className="font-bold text-xl mb-2">Dirección</div>
+                    <div className="text-muted-foreground text-base leading-relaxed">
                       Av. Construcción 123, Torre ProBuild
                       <br />
                       Ciudad Capital, CP 12345
                     </div>
                   </div>
                 </div>
+              </CardContent>
+            </Card>
 
+            <Card className="shadow-lg">
+              <CardContent className="p-8">
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center flex-shrink-0">
-                    <Phone className="w-6 h-6 text-secondary" />
+                  <div className="w-14 h-14 rounded-full bg-cyan-500/10 flex items-center justify-center flex-shrink-0">
+                    <Phone className="w-7 h-7 text-cyan-500" />
                   </div>
                   <div>
-                    <div className="font-semibold mb-1">Teléfono</div>
-                    <div className="text-muted-foreground">
+                    <div className="font-bold text-xl mb-2">Teléfono</div>
+                    <div className="text-muted-foreground text-base leading-relaxed">
                       +123 456 7890
                       <br />
                       +123 456 7891
                     </div>
                   </div>
                 </div>
+              </CardContent>
+            </Card>
 
+            <Card className="shadow-lg">
+              <CardContent className="p-8">
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center flex-shrink-0">
-                    <Mail className="w-6 h-6 text-secondary" />
+                  <div className="w-14 h-14 rounded-full bg-cyan-500/10 flex items-center justify-center flex-shrink-0">
+                    <Mail className="w-7 h-7 text-cyan-500" />
                   </div>
                   <div>
-                    <div className="font-semibold mb-1">Email</div>
-                    <div className="text-muted-foreground">
+                    <div className="font-bold text-xl mb-2">Email</div>
+                    <div className="text-muted-foreground text-base leading-relaxed">
                       info@probuild.com
                       <br />
                       proyectos@probuild.com
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
+              </CardContent>
+            </Card>
 
-            <div className="bg-muted/30 p-6 rounded-lg">
-              <h4 className="font-semibold mb-2">Horario de Atención</h4>
-              <p className="text-sm text-muted-foreground">
-                Lunes a Viernes: 8:00 AM - 6:00 PM
-                <br />
-                Sábados: 9:00 AM - 1:00 PM
-                <br />
-                Domingos: Cerrado
-              </p>
-            </div>
+            <Card className="shadow-lg">
+              <CardContent className="p-8">
+                <div className="flex items-start gap-4">
+                  <div className="w-14 h-14 rounded-full bg-cyan-500/10 flex items-center justify-center flex-shrink-0">
+                    <Clock className="w-7 h-7 text-cyan-500" />
+                  </div>
+                  <div>
+                    <div className="font-bold text-xl mb-2">Horario de Atención</div>
+                    <div className="text-muted-foreground text-base leading-relaxed">
+                      Lunes a Viernes: 8:00 AM - 6:00 PM
+                      <br />
+                      Sábados: 9:00 AM - 1:00 PM
+                      <br />
+                      Domingos: Cerrado
+                    </div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8 mt-8">
+            <Card className="shadow-lg md:col-span-2">
+              <CardContent className="p-8">
+                <div className="flex items-start gap-4">
+                  <div className="w-14 h-14 rounded-full bg-cyan-500/10 flex items-center justify-center flex-shrink-0">
+                    <Building className="w-7 h-7 text-cyan-500" />
+                  </div>
+                  <div>
+                    <div className="font-bold text-xl mb-2">Acerca de Guadalupe Group</div>
+                    <div className="text-muted-foreground text-base leading-relaxed">
+                      Somos una empresa constructora con amplia experiencia en proyectos residenciales, comerciales e
+                      industriales. Nuestro compromiso es entregar obras de calidad, cumpliendo con los más altos
+                      estándares de seguridad y sostenibilidad. Contáctanos para discutir tu próximo proyecto.
+                    </div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </div>
