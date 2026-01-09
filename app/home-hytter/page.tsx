@@ -38,142 +38,135 @@ export default function HomeHytterPage() {
 
   const models = [
     {
-      name: "Modelo Básico",
-      size: "36m²",
-      description: "Un monoambiente totalmente habitable",
-      distribution: ["Living-Comedor", "Cocina Integrada", "Baño Completo", "1 Dormitorio"],
+      name: "Modelo Frihet",
+      size: "Personalizable",
+      description: "Brinda un espacio confortable monoambiental de diferentes medidas. Es una solución rápida, funcional y espaciosa.",
       features: [
-        "Aberturas de PVC con DVH",
-        "Pisos Vinílicos símil madera",
-        "Revestimientos cerámicos",
-        "Grifería FV",
-        "Aislamiento térmico en paredes y techos",
-        "Revestimiento exterior siding símil madera",
+        "Energía eléctrica tradicional. Opcional energía fotovoltaica y eólica.",
+        "Desagües: línea de aguas servidas y aguas grises en sistema Awaduct por métodos de contrapresión ",
+        "Sistema de termofusion para agua fría y caliente en cocina y baño ",
+        "Trabajo a pedido del cliente constituyendo  adicional al valor x m2",
+        "Cubiertas: construidas en tiranteria metálica y chapa trapezoidal negra. Aislante térmico ignífugo",
       ],
       badge: "Accesible",
-      image: "/modern-compact-cabin-home-exterior.jpg",
-    },
-    {
-      name: "Modelo Premium",
-      size: "40m²",
-      description: "Monoambiente con galería semicubierta",
-      distribution: ["Living-Comedor", "Cocina Integrada", "Baño Completo", "1 Dormitorio", "Galería"],
-      features: [
-        "Aberturas de PVC con DVH",
-        "Pisos Porcelanato símil madera",
-        "Mesada de cocina de Silestone",
-        "Aire Acondicionado frío/calor",
-        "Horno eléctrico",
-        "Aislamiento térmico premium",
-      ],
-      badge: "Popular",
-      image: "/premium-cabin-with-covered-gallery.jpg",
+      image: "/imghytter/modfri2.jpeg",
     },
     {
       name: "Modelo Einar",
       size: "Personalizable",
-      description: "Inspirado en las casas del Río Glomma, Noruega",
-      distribution: [
-        "Interiores en maderos estacionados",
-        "Amplios ventanales",
-        "Techos empinados",
-        "Estilo minimalista",
-      ],
+      description: "Es una casa de interiores en maderosestacionados de estilo minimalista,con amplios ventanales, muy luminosa, confortable y con tecnología de primera generación.",
       features: [
-        "Sistema eléctrico fotovoltaico",
-        "Mesadas de algarrobo",
-        "Interiores revestidos en guayubira y quebracho",
-        "Sistema de radiación controlada",
-        "Portales de vidrios insonorizados 4+4",
-        "Biodigestores autolimpiantes",
+"Sistema eléctrico de alimentacion fotovoltaica.",
+"Mesadas y muebles de cocina de algarrobo.",
+"Elementos de toilette marca deca piazza.",
+"Interiores revestidos con madera estacionada de guayubira, quebracho pinotea y otros.",
+"Aberturas de hierro tornado pintado al horno.",
+"Pisos térmicos diferentes gama de maderas tarugado no flotante.",
+"Sistema de radiación de temperatura controlada soft.",
+"Portales de vidrios insonorizados de 4+4 ",
+"Biodigestores tanques autolimpiantes.",
       ],
-      badge: "Premium",
-      image: "/scandinavian-cabin-steep-roof-large-windows.jpg",
+      badge: "Popular",
+      image: "/imghytter/modei.png",
     },
     {
       name: "Modelo Sven",
       size: "Personalizable",
-      description: "Vivienda inspirada en los bosques de Scandinavia",
-      distribution: ["Altos techos", "Amplios ventanales", "Integración con paisaje", "Diseño luminoso"],
+      description: "Vivienda inspirada en los bosques de Scandinavia, con susaltos techos y amplios ventanales para llenar el hogar de luz y ver el mejor paisaje de un amanecer o atardecer",
       features: [
-        "Sistema eléctrico fotovoltaico",
-        "Mesadas y muebles de algarrobo",
-        "Elementos de toilette Deca Piazza",
-        "Smart TV incluida",
-        "Pisos térmicos de madera tarugado",
-        "Calefón electrónico",
+"Sistema eléctrico de alimentacion fotovoltaica.",
+"Mesadas y muebles de cocina de algarrobo.",
+"Elementos de toilette marca deca piazza.",
+"Interiores revestidos con madera estacionada de guayubira, quebracho pinotea y otros.",
+"Aberturas de hierro tornado pintado al horno.",
+"Pisos térmicos diferentes gama de maderas tarugado no flotante.",
+"Sistema de radiación de temperatura controlada soft.",
+"Portales de vidrios insonorizados de 4+4 ",
+"Biodigestores tanques autolimpiantes.",
       ],
-      badge: "Exclusivo",
-      image: "/luxury-scandinavian-forest-cabin-tall-ceilings.jpg",
+      badge: "Premium",
+      image: "/imghytter/modsven.jpeg",
     },
+
     {
       name: "Modelo Helsinki",
       size: "Compacto",
-      description: "Entorno minimalista nórdico ideal para vacaciones",
-      distribution: ["Diseño compacto", "Ambientes integrados", "Rodeado de naturaleza"],
+      description: "Vivienda inspirada enlos entornos minimalistas nórdicos, ideales para disfrutar unas vacaciones rodeados de naturaleza.",
       features: [
-        "Aire acondicionado split frío/calor",
-        "Mesada de Inox con grifería FV",
-        "Elementos Ferrum",
-        "Smart TV",
-        "Pisos tipo flotante símil alemanes",
-        "Biodigestores autolimpiantes",
+"Aire acondicionado split frio/calor oestufa a leña.",
+"Mesada de Inox con bacha y griferia monocomando FV.",
+"Elementos de toilette marca Ferrum.",
+"Interiores revestidos con maderas locales.",
+"Calefón electrónico.",
+"Smart TV.",
+"Aberturas de hierro tornado pintado al horno.",
+"Pisos tipo flotante trabajados de madera simil pisos alemanes.",
+"Puertas internas de MDF standard pintadas.",
+"Portales de vidrios de 2+2.",
+"Biodigestores tanques autolimpiantes.",
       ],
       badge: "Vacacional",
-      image: "/compact-minimalist-nordic-cabin-vacation-home.jpg",
+      image: "/imghytter/modhel.png",
     },
     {
       name: "Modelo Lodge",
       size: "Amplio",
-      description: "Diseño inspirado en las casas vikingas",
-      distribution: ["Construcción con madera de barco", "Entrada destacada", "Espacios amplios"],
+      description: "Su diseño está inspirado en las casas vikingas, las cuales eran construidas con madera de barcos y en su entrada tenian las partes mas importantes de los mismas.",
       features: [
-        "Aire acondicionado split o estufa a leña",
-        "Mesada de Inox con bacha y grifería FV",
-        "Interiores en maderas locales",
-        "Aberturas de hierro tornado pintado",
-        "Puertas internas MDF pintadas",
-        "Portales de vidrios 2+2",
+"Aire acondicionado split frio/calor oestufa a leña.",
+"Mesada de Inox con bacha y griferia monocomando FV.",
+"Elementos de toilette marca Ferrum.",
+"Interiores revestidos con maderas locales.",
+"Calefón electrónico.",
+"Smart TV.",
+"Aberturas de hierro tornado pintado al horno.",
+"Pisos tipo flotante trabajados de madera simil pisos alemanes.",
+"Puertas internas de MDF standard pintadas.",
+"Portales de vidrios de 2+2.",
+"Biodigestores tanques autolimpiantes.",
       ],
       badge: "Rústico",
-      image: "/viking-inspired-a-frame-cabin-wood-exterior.jpg",
+      image: "/imghytter/modlod.jpeg",
     },
     {
       name: "Modelo Cloe",
       size: "Modular",
-      description: "Dormitorios modulares que se ensamblan según tu preferencia",
-      distribution: ["Diseño apilable", "Estructura versátil", "Crea tu espacio ideal", "Configuración flexible"],
+      description: "Dormis exclusivos para Camping y Glamping.",
       features: [
-        "Sistema de ensamble personalizable",
-        "Ventanas circulares panorámicas",
-        "Deck de madera integrado",
-        "Interiores completos con cama",
-        "Ideal para emprendimientos turísticos",
-        "Rápido montaje",
+"Construidos en su totalidad con hormigón H-30.",
+"Malla de hierro aletado de 16mm.",
+"Tiene medidas múltiples aunque la standard es 25 m2 (3,20 x 8,00 x 3,10 mts.)",
+"Instalación eléctrica AA/FC.",
+"Deck interno de nivelación.",
+"Exclusa de extracción de aire.",
+"Se pueden prolongar tantos tubos sean necesarios, según la capacidad del lote.",
+"Son transportables.",
+"Opcional * ventana lateral.",
       ],
       badge: "Modular",
-      image: "/modular-stackable-cabin-dorm-circular-window.jpg",
+      image: "/imghytter/modcam.png",
     },
     {
-      name: "Modelo Glomma - Piscina",
+      name: "NATATORIOS EXCLUSIVOS Y A MEDIDA",
       size: "20 FT / 40 FT",
-      description: "Natatorio de contenedor personalizable con tecnología premium",
-      distribution: [
-        "20 FT: 2.44m ancho x 6m largo x 2.59m alto",
+      description: "Modelo Glomma",
+      features: [
+                "20 FT: 2.44m ancho x 6m largo x 2.59m alto",
         "40 FT: 2.44m ancho x 12m largo x 2.59m alto",
         "Sala de máquinas interna",
         "Base de sustentación requerida",
-      ],
-      features: [
-        "Jacuzzi integrado",
-        "Climatización",
-        "Iluminación LED subacuática",
-        "Hidromasaje localizado",
-        "Sistema de cierre automático",
-        "Garantía de construcción: 10 años",
+"Jacuzzi.",
+"Climatización.",
+"Iluminación subacuática led con color a elección.",
+"Hidromasaje localizado.",
+"División interna.",
+"Techado.",
+"Vidrios laterales.",
+"Sistema de cierre automático.",
+"Deck de madera.",
       ],
       badge: "Premium Pool",
-      image: "/shipping-container-pool-with-deck-illuminated-wate.jpg",
+      image: "/imghytter/modpil.png",
     },
     {
       name: "Módulos Comerciales",
@@ -192,9 +185,10 @@ export default function HomeHytterPage() {
         "Escaleras de acceso",
         "Iluminación integrada",
         "Listo para operar",
+        "Consultar modelos y diseños",
       ],
       badge: "Comercial",
-      image: "/shipping-container-bar-cafe-with-deck-and-awning.jpg",
+      image: "/imghytter/modcaf.png",
     },
   ]
 
@@ -309,22 +303,10 @@ export default function HomeHytterPage() {
 
                     <p className="text-muted-foreground mb-4 text-sm">{model.description}</p>
 
-                    <div className="mb-4">
-                      <h4 className="font-semibold mb-2 text-sm">Distribución:</h4>
-                      <ul className="space-y-1">
-                        {model.distribution.slice(0, 4).map((item, idx) => (
-                          <li key={idx} className="text-sm text-muted-foreground flex items-start">
-                            <CheckCircle2 className="w-4 h-4 mr-2 text-[rgba(251,180,18,1)] flex-shrink-0 mt-0.5" />
-                            {item}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-
                     <div className="mb-6">
                       <h4 className="font-semibold mb-2 text-sm">Características destacadas:</h4>
                       <ul className="space-y-1">
-                        {model.features.slice(0, 3).map((feature, idx) => (
+                        {model.features.map((feature, idx) => (
                           <li key={idx} className="text-sm text-muted-foreground flex items-start">
                             <CheckCircle2 className="w-4 h-4 mr-2 text-[rgba(251,180,18,1)] flex-shrink-0 mt-0.5" />
                             {feature}
@@ -375,10 +357,11 @@ export default function HomeHytterPage() {
             {/* Promotional Content */}
             <div className="space-y-6">
               <div className="relative h-[400px] rounded-lg overflow-hidden shadow-2xl">
-                <Image src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Captura%20de%20pantalla%202026-01-08%20203710-32Ve2ePemCIGewmzEKz4tNjTGiBgWN.png" alt="Creamos la casa de tus sueños" fill className="object-contain" />
+                <Image src="/imghytter/modelocont.jpeg" alt="Creamos la casa de tus sueños" fill className="object-cover" />
               </div>
 
               <div className="space-y-4 text-lg">
+                                <h2 className="text-[rgba(251,180,18,1)] text-3xl font-bold mb-4">Creamos la casa de tus sueños</h2>
                 <p className="flex items-start gap-3">
                   <span className="text-[rgba(251,180,18,1)] font-bold">|</span>
                   <span>Conocé nuestros modelos exclusivos de Casas y Dormis.</span>

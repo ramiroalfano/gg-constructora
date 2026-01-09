@@ -58,7 +58,7 @@ export function UpcomingProjects() {
               <Card className="overflow-hidden group hover:shadow-xl transition-all hover:-translate-y-1 cursor-pointer h-full">
                 <div className="relative h-80 overflow-hidden">
                   <img
-                    src={project.image || "/placeholder.svg"}
+                    src={project.image || "/images/logohy2.png"}
                     alt={project.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   />
