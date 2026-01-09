@@ -1,6 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { MapPin, Calendar } from "lucide-react"
+import Image from "next/image"
 
 export function CompletedProjects() {
   const projects = [
@@ -26,7 +27,7 @@ export function CompletedProjects() {
       year: "2023",
       category: "Industrial",
       description: "Instalaciones industriales de última generación con tecnología automatizada.",
-      image: "/modern-manufacturing-facility.png",
+      image: "/modern-manufacturing-facility.jpg",
     },
     {
       title: "Conjunto Habitacional Los Pinos",
@@ -71,13 +72,15 @@ export function CompletedProjects() {
               key={project.title}
               className="overflow-hidden group cursor-pointer hover:shadow-lg transition-shadow"
             >
-              <div className="relative h-64 overflow-hidden">
-                <img
+              <div className="relative h-64 overflow-hidden bg-muted">
+                <Image
                   src={project.image || "/placeholder.svg"}
                   alt={project.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  fill
+                  className="object-cover group-hover:scale-105 transition-transform duration-300"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 />
-                <Badge className="absolute top-4 right-4 text-secondary-foreground bg-black">
+                <Badge className="absolute top-4 right-4 text-secondary-foreground bg-black z-10">
                   {project.category}
                 </Badge>
               </div>

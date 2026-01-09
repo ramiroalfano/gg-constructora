@@ -11,7 +11,7 @@ export function UpcomingProjects() {
       location: "Construcciones Modulares",
       category: "Vivienda Modular",
       description: "Casas modulares de diseño escandinavo con la mejor calidad y eficiencia energética.",
-      image: "/modern-modular-scandinavian-house-design.jpg",
+      image: "/images/whatsapp-20image-202026-01-05-20at-2014.jpeg",
       href: "/home-hytter",
     },
     {
@@ -19,7 +19,7 @@ export function UpcomingProjects() {
       location: "Refugios Naturales",
       category: "Construcción Ecológica",
       description: "Cabañas de madera en armonía con la naturaleza, diseñadas para el confort y la sostenibilidad.",
-      image: "/wooden-cabin-in-nature-ecological-design.jpg",
+      image: "/imghytter/modfri2.jpeg",
       href: "/cabanas",
     },
     {
@@ -27,7 +27,7 @@ export function UpcomingProjects() {
       location: "Eficiencia Energética",
       category: "Energía Renovable",
       description: "Soluciones de energía renovable para hogares sostenibles con tecnología europea de vanguardia.",
-      image: "/solar-panels-renewable-energy-modern-home.jpg",
+      image: "/images/be601da691b22ffb6e57dd9cb30dd719-20-281-29.jpg",
       href: "/home-euroenergia",
     },
     {
@@ -36,7 +36,7 @@ export function UpcomingProjects() {
       category: "Construcción",
       description:
         "Servicios completos de construcción, diseño y consultoría para proyectos residenciales y comerciales.",
-      image: "/construction-services-architecture-planning.jpg",
+      image: "/images/be601da691b22ffb6e57dd9cb30dd719-20-281-29.jpg",
       href: "/servicios",
     },
   ]
