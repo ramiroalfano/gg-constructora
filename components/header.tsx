@@ -15,8 +15,12 @@ export function Header() {
   const isHytterPage = pathname === "/home-hytter"
   const isEuroenergiaPage = pathname === "/home-euroenergia"
 
-  const logoSrc = isHytterPage ? "/images/logohy2.png" : isEuroenergiaPage ? "/images/logoeu2.png" : "/images/logo.png"
-  const logoAlt = isHytterPage ? "Logo Hytter" : isEuroenergiaPage ? "Logo Euroenergia" : "ProBuild Logo"
+  const logoSrc = isHytterPage
+    ? "/images/logohy2.png"
+    : isEuroenergiaPage
+      ? "/images/logoeu2.png"
+      : "/images/logo-gg.jpg"
+  const logoAlt = isHytterPage ? "Logo Hytter" : isEuroenergiaPage ? "Logo Euroenergia" : "Guadalupe Group Logo"
 
   // Color schemes for different pages
   const brandColor = isHytterPage

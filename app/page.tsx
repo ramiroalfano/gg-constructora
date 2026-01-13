@@ -12,8 +12,8 @@ export default function Page() {
     <main className="min-h-screen">
       <Header />
       <Hero />
-      <UpcomingProjects />
       <About />
+      <UpcomingProjects />
       <CompletedProjects />
       <Contact />
       <Footer />
