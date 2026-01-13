@@ -267,79 +267,28 @@ export default function HomeHytterPage() {
 
       <section className="py-24 bg-muted/30">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
-            <Badge className="mb-4 bg-[rgba(251,180,18,1)] text-black">Nuestros Modelos</Badge>
-            <h2 className="text-4xl font-bold mb-4">Catálogo Hytter</h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto">
-              Descubrí nuestros modelos de cabañas escandinavas, desde opciones accesibles hasta diseños premium con
-              tecnología de vanguardia
-            </p>
-          </div>
-
-          <div className="text-center">
-            <Link href="/cabanas">
-              <Button
-                size="lg"
-                className="bg-[rgba(251,180,18,1)] hover:bg-[rgba(251,180,18,0.9)] text-black rounded-full font-semibold px-8"
-              >
-                Ver Catálogo Completo
-              </Button>
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* Promotional CTA Section with QR code and cabin image */}
-      <section className="py-24 bg-gradient-to-br from-background to-muted/30">
-        <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
-            {/* QR Code Card */}
-            <div className="flex justify-center md:justify-end">
-              <Card className="bg-white p-8 text-center shadow-xl max-w-sm">
-                <CardContent className="pt-6">
-                  <Image
-                    src="/images/captura-20de-20pantalla-202026-01-08-20203426.png"
-                    alt="QR Code Hytter WhatsApp"
-                    width={280}
-                    height={350}
-                    className="mx-auto"
-                  />
-                </CardContent>
-              </Card>
+            {/* Image Side */}
+            <div className="relative h-[500px] rounded-xl overflow-hidden shadow-2xl">
+              <Image src="/imghytter/modei.png" alt="Modelo Cabaña Hytter" fill className="object-cover" />
             </div>
 
-            {/* Promotional Content */}
+            {/* Content Side */}
             <div className="space-y-6">
-              <div className="relative h-[400px] rounded-lg overflow-hidden shadow-2xl">
-                <Image
-                  src="/imghytter/modelocont.jpeg"
-                  alt="Creamos la casa de tus sueños"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-
-              <div className="space-y-4 text-lg">
-                <h2 className="text-[rgba(251,180,18,1)] text-3xl font-bold mb-4">Creamos la casa de tus sueños</h2>
-                <p className="flex items-start gap-3">
-                  <span className="text-[rgba(251,180,18,1)] font-bold">|</span>
-                  <span>Conocé nuestros modelos exclusivos de Casas y Dormis.</span>
-                </p>
-                <p className="flex items-start gap-3">
-                  <span className="text-[rgba(251,180,18,1)] font-bold">|</span>
-                  <span>Arquitectura escandinava única en el país.</span>
-                </p>
-                <p className="flex items-start gap-3">
-                  <span className="text-[rgba(251,180,18,1)] font-bold">|</span>
-                  <span>Construcción 100% amigable con el medio ambiente.</span>
-                </p>
-                <p className="flex items-start gap-3">
-                  <span className="text-[rgba(251,180,18,1)] font-bold">|</span>
-                  <span>La mejor financiación del mercado.</span>
-                </p>
-              </div>
-
-              <div className="pt-4"></div>
+              <Badge className="bg-[rgba(251,180,18,1)] text-black">Nuestros Modelos</Badge>
+              <h2 className="text-4xl font-bold">Catálogo Hytter</h2>
+              <p className="text-muted-foreground text-lg">
+                Descubrí nuestros modelos de cabañas escandinavas, desde opciones accesibles hasta diseños premium con
+                tecnología de vanguardia
+              </p>
+              <Link href="/cabanas">
+                <Button
+                  size="lg"
+                  className="bg-[rgba(251,180,18,1)] hover:bg-[rgba(251,180,18,0.9)] text-black rounded-full font-semibold px-8"
+                >
+                  IR AL CATÁLOGO
+                </Button>
+              </Link>
             </div>
           </div>
         </div>
