@@ -26,8 +26,7 @@ export function About() {
         <div className="max-w-3xl mx-auto text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-balance">Excelencia en Construcción</h2>
           <p className="text-lg text-muted-foreground text-pretty">
-            somos una empresa de construccion dedicada a la obra civil con mas de 15 años de experiencia que avalan nuestra calidad y eficacia
-Servicios o productos principales: obras civiles, montajes industriales, obras electromecanicas y galpones
+            Somos una empresa de construccion con mas de 15 años de experiencia que avalan nuestra calidad y eficacia. nos especializamos en: Obras civiles, Montajes industriales, Obras electromagneticas y Galpones.
           </p>
         </div>
 

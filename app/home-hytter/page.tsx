@@ -233,9 +233,7 @@ export default function HomeHytterPage() {
             <Badge className="mb-4 bg-cyan-500 text-black">Vivienda Modular</Badge>
 
             <p className="text-xl text-white/90 mb-8 text-pretty">
-              somos una empresa de construccion que construye cabañas escandinavas (NO prefabricadas) de maxima calidad,
-              en materiales naturales, teniendo en cuenta el medioambiente para la estetica de las cabañas integrandolas
-              en el y para el cuidado de el mismo.
+              Construimos mas que cabañas, Construimos historias
             </p>
             <Button
               size="lg"

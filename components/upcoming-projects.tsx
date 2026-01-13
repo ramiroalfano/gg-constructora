@@ -10,8 +10,8 @@ export function UpcomingProjects() {
       title: "Home Hytter",
       location: "Construcciones Modulares",
       category: "Vivienda Modular",
-      description: "Casas modulares de diseño escandinavo con la mejor calidad y eficiencia energética.",
-      image: "/images/whatsapp-20image-202026-01-05-20at-2014.jpeg",
+      description: "Cabañas escandinavas unicas en el mercado, Ecofriendly y con la mas alta calidad.",
+      image: "/images/hy.jpeg",
       href: "/home-hytter",
     },
     {
@@ -23,7 +23,7 @@ export function UpcomingProjects() {
       href: "/cabanas",
     },
     {
-      title: "Home Euroenergia",
+      title: "Euroenergia",
       location: "Eficiencia Energética",
       category: "Energía Renovable",
       description: "Soluciones de energía renovable para hogares sostenibles con tecnología europea de vanguardia.",
@@ -47,8 +47,7 @@ export function UpcomingProjects() {
         <div className="max-w-3xl mx-auto text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-balance">Nuestras Especialidades</h2>
           <p className="text-lg text-muted-foreground text-pretty">
-            Descubre las áreas en las que nos especializamos y cómo podemos ayudarte a construir el proyecto de tus
-            sueños.
+            Descubre las áreas en las que nos especializamos y como podemos ayudarte a construir tu proyecto.
           </p>
         </div>
 

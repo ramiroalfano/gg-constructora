@@ -13,15 +13,15 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: "/images/footer-logo.png",
+        url: "/images/2.png",
         media: "(prefers-color-scheme: light)",
       },
       {
-        url: "/images/footer-logo.png",
+        url: "/images/2.png",
         media: "(prefers-color-scheme: dark)",
       },
       {
-        url: "/images/footer-logo.png",
+        url: "/images/2.png",
         type: "image/svg+xml",
       },
     ],
