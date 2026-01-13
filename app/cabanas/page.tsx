@@ -3,7 +3,7 @@ import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { TreePine, Mountain, Heart, Hammer, CheckCircle2 } from "lucide-react"
+import { TreePine, Mountain, Heart, Hammer, CheckCircle2, MessageCircle } from "lucide-react"
 import Image from "next/image"
 
 export default function CabanasPage() {
@@ -173,16 +173,17 @@ export default function CabanasPage() {
       <Header />
 
       {/* Hero Section */}
-      <section className="relative pt-32 pb-16 overflow-hidden">
+      <section className="relative pt-32 pb-32 min-h-[600px] overflow-hidden">
         <Image src="/imghytter/modhel.png" alt="Cabañas Background" fill className="object-cover z-0" priority />
         <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black/80 z-0" />
 
         <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-4xl mx-auto text-center">
+          <div className="max-w-4xl mx-auto text-center flex flex-col items-center justify-center min-h-[400px]">
+            <Image src="/images/logohy2.png" alt="Hytter Logo" width={180} height={60} className="mb-6" />
             <Badge className="mb-4 bg-[rgba(251,180,18,1)] hover:bg-[rgba(251,180,18,0.8)] text-black">
               Construcción Ecológica
             </Badge>
-            <h1 className="text-5xl md:text-7xl font-bold mb-6 text-balance">Cabañas</h1>
+            <h1 className="text-5xl md:text-7xl font-bold mb-6 text-balance text-white">Cabañas</h1>
             <p className="text-xl text-white mb-8 text-pretty">
               Refugios naturales de madera que te conectan con la naturaleza. Diseñadas para ofrecer confort y
               sostenibilidad en perfecta armonía con el medio ambiente.
@@ -198,24 +199,6 @@ export default function CabanasPage() {
       </section>
 
       {/* Features Section */}
-      <section className="py-24">
-        <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {features.map((feature) => {
-              const Icon = feature.icon
-              return (
-                <Card key={feature.title} className="border-border">
-                  <CardContent className="pt-6">
-                    <Icon className="w-12 h-12 mb-4 text-[rgba(251,180,18,1)]" />
-                    <h3 className="text-xl font-bold mb-2">{feature.title}</h3>
-                    <p className="text-muted-foreground text-sm">{feature.description}</p>
-                  </CardContent>
-                </Card>
-              )
-            })}
-          </div>
-        </div>
-      </section>
 
       <section className="py-24 bg-muted/30">
         <div className="container mx-auto px-4">
@@ -234,9 +217,7 @@ export default function CabanasPage() {
             {models.map((model, index) => (
               <Card key={model.name} className="border-border hover:shadow-lg transition-shadow overflow-hidden">
                 <div className={`grid md:grid-cols-2 gap-0 ${index % 2 === 1 ? "md:flex-row-reverse" : ""}`}>
-                  <div
-                    className={`relative h-[400px] w-full overflow-hidden bg-muted ${index % 2 === 1 ? "md:order-2" : ""}`}
-                  >
+                  <div className={`relative w-full overflow-hidden bg-muted ${index % 2 === 1 ? "md:order-2" : ""}`}>
                     <Image
                       src={model.image || "/placeholder.svg"}
                       alt={model.name}
@@ -270,7 +251,8 @@ export default function CabanasPage() {
                       </ul>
                     </div>
 
-                    <Button className="w-full bg-[rgba(251,180,18,1)] hover:bg-[rgba(251,180,18,0.8)] text-black">
+                    <Button className="w-full bg-[rgba(251,180,18,1)] hover:bg-[rgba(251,180,18,0.8)] text-black flex items-center gap-2">
+                      <MessageCircle className="w-4 h-4" />
                       Consultanos por modelo
                     </Button>
                   </CardContent>

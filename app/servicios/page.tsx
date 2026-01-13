@@ -3,35 +3,68 @@ import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Building2, Pencil, Settings, Users } from "lucide-react"
+import { Sun, Wind, Cable, Wrench, ParkingCircle, CheckCircle } from "lucide-react"
+import Image from "next/image"
 
 export default function ServiciosPage() {
-  const services = [
+  const mainServices = [
     {
-      icon: Building2,
-      title: "Construcción",
+      icon: Sun,
+      title: "Energía Fotovoltaica",
       description:
-        "Construcción de proyectos residenciales, comerciales e industriales con los más altos estándares de calidad.",
-      items: ["Obra nueva", "Ampliaciones", "Remodelaciones", "Construcción modular"],
+        "Diseñamos y ejecutamos sistemas de captación solar de vanguardia, desde soluciones de autoconsumo industrial hasta la implementación de infraestructuras para inyección a red.",
     },
     {
-      icon: Pencil,
-      title: "Diseño y Arquitectura",
-      description: "Diseños arquitectónicos personalizados que combinan funcionalidad y estética.",
-      items: ["Diseño arquitectónico", "Planos y permisos", "Diseño de interiores", "Renders 3D"],
+      icon: Wind,
+      title: "Energía Eólica",
+      description:
+        "Desarrollamos y montamos artefactos de generación eólica adaptados a diversos regímenes de viento, asegurando la máxima durabilidad y rendimiento mecánico.",
+    },
+  ]
+
+  const detailedServices = [
+    {
+      icon: Sun,
+      title: "Panelería Solar",
+      description:
+        "Creamos soluciones fotovoltaicas de alta calidad, diseñadas para ofrecer el máximo rendimiento energético y una larga vida útil. Seleccionamos e instalamos paneles de última generación que permiten una captación solar eficiente, adaptándose a proyectos de autoconsumo industrial, a infraestructuras destinadas a la inyección a red y a proyectos habitacionales.",
+      image: "/solar-panels-installation-on-roof.jpg",
     },
     {
-      icon: Settings,
-      title: "Ingeniería",
-      description: "Soluciones de ingeniería estructural, eléctrica y sanitaria para todo tipo de proyectos.",
-      items: ["Ingeniería estructural", "Instalaciones eléctricas", "Sistemas sanitarios", "Climatización"],
+      icon: Wind,
+      title: "Molinos Eólicos",
+      description:
+        "Nuestra línea de molinos eólicos ofrece soluciones eficientes para la generación de energía renovable a partir del viento. Diseñamos e implementamos sistemas eólicos adaptados a las condiciones específicas de cada emplazamiento, tanto para proyectos de autoconsumo como para instalaciones de mayor escala orientadas a la inyección a red. Trabajamos con tecnología fiable y de alto rendimiento, garantizando una producción energética estable, segura y sostenible a largo plazo.",
+      image: "/wind-turbines-renewable-energy.jpg",
     },
     {
-      icon: Users,
-      title: "Consultoría",
-      description: "Asesoría integral en todas las fases de tu proyecto de construcción.",
-      items: ["Gestión de proyectos", "Inspección técnica", "Presupuestos", "Supervisión de obra"],
+      icon: Cable,
+      title: "Instalación a través de Sistema de Cableado",
+      description:
+        "Construimos la instalación a través de sistemas de cableado diseñados para garantizar una distribución eléctrica segura, eficiente y duradera. Planificamos y ejecutamos el tendido de cables conforme a normativas IRAM, ISO, UE, optimizando la distribución de energía desde los sistemas de generación hasta los puntos de consumo e inyección a red. Aseguramos una integración ordenada y eficaz que maximiza el rendimiento y la seguridad de cada instalación.",
+      image: "/electrical-cable-installation-industrial.jpg",
     },
+    {
+      icon: Wrench,
+      title: "Inspección y Mantenimiento de Obra",
+      description:
+        "Ofrecemos servicios de inspección y mantenimiento de obra orientados a garantizar el correcto funcionamiento, la seguridad y la durabilidad de cada instalación. Realizamos evaluaciones técnicas, detección preventiva de fallas y tareas de mantenimiento correctivo y preventivo, asegurando que las infraestructuras cumplan con los estándares de calidad, eficiencia y normativa vigente a lo largo del tiempo.",
+      image: "/technician-inspecting-solar-panels-maintenance.jpg",
+    },
+    {
+      icon: ParkingCircle,
+      title: "Estacionamientos Autosustentables",
+      description:
+        "Desarrollamos estacionamientos sustentables que integran soluciones de energía renovable y eficiencia energética, combinando infraestructura funcional con un enfoque ambientalmente responsable. Incorporamos sistemas de panelería solar, puntos de carga para vehículos eléctricos y diseños optimizados que reducen el impacto ambiental, aportando valor a espacios comerciales, industriales y urbanos mediante una movilidad más limpia y sostenible.",
+      image: "/solar-panel-parking-lot-electric-car-charging.jpg",
+    },
+  ]
+
+  const benefits = [
+    "Reducción significativa en los costos de electricidad",
+    "Sistemas diseñados para maximizar la producción energética según las necesidades reales de cada cliente",
+    "Tecnología de alta calidad y componentes certificados",
+    "Durabilidad y alto rendimiento garantizados",
   ]
 
   return (
@@ -42,39 +75,57 @@ export default function ServiciosPage() {
       <section className="pt-32 pb-16 bg-gradient-to-b from-black to-background">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <Badge className="mb-4 bg-cyan-500 text-black">Soluciones Integrales</Badge>
-            <h1 className="text-5xl md:text-7xl font-bold mb-6 text-balance">Servicios</h1>
+            <Badge className="mb-4 bg-[#328251] text-white">Energías Renovables</Badge>
+            <h1 className="text-5xl md:text-7xl font-bold mb-6 text-balance">Servicios Euroenergia</h1>
             <p className="text-xl text-muted-foreground mb-8 text-pretty">
-              Ofrecemos servicios completos de construcción, diseño y consultoría para convertir tus proyectos en
-              realidad con excelencia y profesionalismo.
+              Impulsados por el sol, movidos por el viento. Soluciones integrales en energía fotovoltaica y eólica para
+              un mundo más sustentable.
             </p>
-            <Button size="lg" className="bg-cyan-500 hover:bg-cyan-600 text-black rounded-full">
+            <Button size="lg" className="bg-[#328251] hover:bg-[#27613f] text-white rounded-full">
               Solicitar Cotización
             </Button>
           </div>
         </div>
       </section>
 
-      {/* Services Section */}
+      {/* Benefits Section */}
+      <section className="py-16 bg-muted/30">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-3xl font-bold mb-8 text-center text-[#328251]">Beneficios de Nuestros Sistemas</h2>
+            <div className="grid md:grid-cols-2 gap-6">
+              {benefits.map((benefit, index) => (
+                <div key={index} className="flex items-start gap-3">
+                  <CheckCircle className="w-6 h-6 text-[#328251] flex-shrink-0 mt-1" />
+                  <p className="text-muted-foreground">{benefit}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Main Services Section */}
       <section className="py-24">
         <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-2 gap-8">
-            {services.map((service) => {
+          <div className="text-center mb-12">
+            <Badge className="mb-4 bg-[#328251] text-white">Servicios Principales</Badge>
+            <h2 className="text-4xl font-bold mb-4">Energía Limpia y Sostenible</h2>
+            <p className="text-muted-foreground max-w-2xl mx-auto">
+              Ofrecemos soluciones completas en energía renovable adaptadas a las necesidades de cada proyecto
+            </p>
+          </div>
+          <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            {mainServices.map((service) => {
               const Icon = service.icon
               return (
-                <Card key={service.title} className="border-border">
-                  <CardContent className="pt-6">
-                    <Icon className="w-12 h-12 mb-4 text-cyan-400" />
+                <Card key={service.title} className="border-[#328251]/20 hover:border-[#328251]/50 transition-colors">
+                  <CardContent className="pt-8 pb-8">
+                    <div className="w-16 h-16 rounded-full bg-[#328251]/10 flex items-center justify-center mb-4">
+                      <Icon className="w-8 h-8 text-[#328251]" />
+                    </div>
                     <h3 className="text-2xl font-bold mb-3">{service.title}</h3>
-                    <p className="text-muted-foreground mb-4">{service.description}</p>
-                    <ul className="space-y-2">
-                      {service.items.map((item) => (
-                        <li key={item} className="flex items-center gap-2 text-sm">
-                          <div className="w-1.5 h-1.5 rounded-full bg-cyan-400" />
-                          {item}
-                        </li>
-                      ))}
-                    </ul>
+                    <p className="text-muted-foreground leading-relaxed">{service.description}</p>
                   </CardContent>
                 </Card>
               )
@@ -83,23 +134,46 @@ export default function ServiciosPage() {
         </div>
       </section>
 
-      {/* Process Section */}
+      {/* Detailed Services Section */}
       <section className="py-24 bg-muted/30">
         <div className="container mx-auto px-4">
-          <h2 className="text-4xl font-bold mb-12 text-center">Nuestro Proceso</h2>
-          <div className="grid md:grid-cols-4 gap-8">
-            {[
-              { step: "01", title: "Consulta Inicial", desc: "Analizamos tus necesidades y objetivos" },
-              { step: "02", title: "Planificación", desc: "Desarrollamos el plan y presupuesto" },
-              { step: "03", title: "Ejecución", desc: "Construimos con calidad y puntualidad" },
-              { step: "04", title: "Entrega", desc: "Finalización y garantía de tu proyecto" },
-            ].map((phase) => (
-              <div key={phase.step} className="text-center">
-                <div className="text-6xl font-bold text-cyan-400/20 mb-4">{phase.step}</div>
-                <h3 className="text-xl font-bold mb-2">{phase.title}</h3>
-                <p className="text-muted-foreground text-sm">{phase.desc}</p>
-              </div>
-            ))}
+          <div className="text-center mb-12">
+            <Badge className="mb-4 bg-[#328251] text-white">Servicios Especializados</Badge>
+            <h2 className="text-4xl font-bold mb-4">Soluciones Integrales</h2>
+            <p className="text-muted-foreground max-w-2xl mx-auto">
+              Desde la planificación hasta el mantenimiento, cubrimos cada aspecto de tu proyecto de energía renovable
+            </p>
+          </div>
+          <div className="flex flex-col gap-6 max-w-5xl mx-auto">
+            {detailedServices.map((service) => {
+              const Icon = service.icon
+              return (
+                <Card key={service.title} className="border-border hover:shadow-lg transition-shadow w-full">
+                  <CardContent className="pt-8 pb-8">
+                    <div className="flex flex-col md:flex-row items-start gap-6">
+                      <div className="w-full md:w-[40%] flex-shrink-0">
+                        <Image
+                          src={service.image || "/placeholder.svg"}
+                          alt={service.title}
+                          width={400}
+                          height={300}
+                          className="rounded-lg object-cover w-full h-[200px] md:h-[250px]"
+                        />
+                      </div>
+                      <div className="flex-1">
+                        <div className="flex items-start gap-4 mb-3">
+                          <div className="w-12 h-12 rounded-full bg-[#328251]/10 flex items-center justify-center flex-shrink-0">
+                            <Icon className="w-6 h-6 text-[#328251]" />
+                          </div>
+                          <h3 className="text-xl font-bold">{service.title}</h3>
+                        </div>
+                        <p className="text-muted-foreground leading-relaxed">{service.description}</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              )
+            })}
           </div>
         </div>
       </section>
@@ -107,13 +181,13 @@ export default function ServiciosPage() {
       {/* CTA Section */}
       <section className="py-24">
         <div className="container mx-auto px-4">
-          <Card className="bg-gradient-to-r from-cyan-500 to-blue-500 border-0 text-black">
+          <Card className="bg-gradient-to-r from-[#328251] to-[#27613f] border-0 text-white">
             <CardContent className="p-12 text-center">
-              <h2 className="text-4xl font-bold mb-4">¿Listo para Empezar tu Proyecto?</h2>
-              <p className="text-lg mb-8 max-w-2xl mx-auto">
-                Contáctanos hoy y recibe una cotización personalizada sin compromiso
+              <h2 className="text-4xl font-bold mb-4">¿Listo para Generar tu Propia Energía?</h2>
+              <p className="text-lg mb-8 max-w-2xl mx-auto opacity-90">
+                Contáctanos hoy y recibe una cotización personalizada para tu proyecto de energía renovable
               </p>
-              <Button size="lg" variant="outline" className="bg-white text-black hover:bg-gray-100">
+              <Button size="lg" variant="outline" className="bg-white text-[#328251] hover:bg-gray-100 font-semibold">
                 Contactar Ahora
               </Button>
             </CardContent>

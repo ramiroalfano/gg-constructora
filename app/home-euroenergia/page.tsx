@@ -3,8 +3,9 @@ import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Sun, Wind, Phone, MapPin, Mail } from "lucide-react"
+import { Sun, Wind, Phone, MapPin, Mail, ArrowRight } from "lucide-react"
 import Image from "next/image"
+import Link from "next/link"
 
 export default function HomeEuroenergiaPage() {
   const services = [
@@ -73,30 +74,7 @@ export default function HomeEuroenergiaPage() {
         </div>
       </section>
 
-      <section className="py-24">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold mb-4">Nuestros Servicios</h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Soluciones energéticas renovables diseñadas para maximizar eficiencia y rendimiento
-            </p>
-          </div>
-          <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-            {services.map((service) => {
-              const Icon = service.icon
-              return (
-                <Card key={service.title} className="border-border hover:border-green-400 transition-colors">
-                  <CardContent className="pt-6">
-                    <Icon className="w-12 h-12 mb-4 text-green-400" />
-                    <h3 className="text-2xl font-bold mb-3">{service.title}</h3>
-                    <p className="text-muted-foreground leading-relaxed">{service.description}</p>
-                  </CardContent>
-                </Card>
-              )
-            })}
-          </div>
-        </div>
-      </section>
+      <section className="py-24"></section>
 
       <section className="py-24 bg-muted/30">
         <div className="container mx-auto px-4">
@@ -203,6 +181,29 @@ export default function HomeEuroenergiaPage() {
               </CardContent>
             </Card>
           </div>
+
+          <Link href="/servicios" className="block max-w-4xl mx-auto mb-8 group">
+            <Card className="border-green-400/50 hover:border-green-400 transition-all hover:shadow-lg cursor-pointer">
+              <CardContent className="p-8">
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center gap-4">
+                    <div className="w-16 h-16 rounded-full bg-green-400/10 flex items-center justify-center flex-shrink-0">
+                      <Sun className="w-8 h-8 text-green-400" />
+                    </div>
+                    <div>
+                      <h3 className="text-2xl font-bold mb-2 group-hover:text-green-400 transition-colors">
+                        Ver Nuestros Servicios
+                      </h3>
+                      <p className="text-muted-foreground">
+                        Descubrí todos los servicios de energía renovable que ofrecemos
+                      </p>
+                    </div>
+                  </div>
+                  <ArrowRight className="w-8 h-8 text-green-400 group-hover:translate-x-2 transition-transform" />
+                </div>
+              </CardContent>
+            </Card>
+          </Link>
 
           <Card className="bg-gradient-to-r from-green-500 to-emerald-500 border-0 text-black max-w-4xl mx-auto">
             <CardContent className="p-8 text-center">
