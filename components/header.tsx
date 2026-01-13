@@ -14,35 +14,41 @@ export function Header() {
 
   const isHytterPage = pathname === "/home-hytter"
   const isEuroenergiaPage = pathname === "/home-euroenergia"
+  const isCabanasPage = pathname === "/cabanas"
 
-  const logoSrc = isHytterPage
-    ? "/images/logohy2.png"
-    : isEuroenergiaPage
-      ? "/images/logoeu2.png"
-      : "/images/logo-gg.jpg"
-  const logoAlt = isHytterPage ? "Logo Hytter" : isEuroenergiaPage ? "Logo Euroenergia" : "Guadalupe Group Logo"
+  const logoSrc =
+    isHytterPage || isCabanasPage ? "/images/logohy2.png" : isEuroenergiaPage ? "/images/logoeu2.png" : "/images/2.png"
+  const logoAlt =
+    isHytterPage || isCabanasPage ? "Logo Hytter" : isEuroenergiaPage ? "Logo Euroenergia" : "Guadalupe Group Logo"
 
   // Color schemes for different pages
-  const brandColor = isHytterPage
-    ? "rgba(251,180,18,1)"
-    : isEuroenergiaPage
-      ? "rgba(134,239,172,1)"
-      : "rgba(11,190,240,1)"
-  const hoverColor = isHytterPage ? "text-[rgba(251,180,18,1)]" : isEuroenergiaPage ? "text-green-300" : "text-cyan-400"
-  const buttonBg = isHytterPage ? "bg-[rgba(251,180,18,1)]" : isEuroenergiaPage ? "bg-[#328251]" : "bg-cyan-500"
-  const buttonHover = isHytterPage
-    ? "hover:bg-[rgba(251,180,18,0.8)]"
-    : isEuroenergiaPage
-      ? "hover:bg-[#27613f]"
-      : "hover:bg-cyan-600"
+  const brandColor =
+    isHytterPage || isCabanasPage
+      ? "rgba(251,180,18,1)"
+      : isEuroenergiaPage
+        ? "rgba(134,239,172,1)"
+        : "rgba(11,190,240,1)"
+  const hoverColor =
+    isHytterPage || isCabanasPage ? "text-[rgba(251,180,18,1)]" : isEuroenergiaPage ? "text-green-300" : "text-cyan-400"
+  const buttonBg =
+    isHytterPage || isCabanasPage ? "bg-[rgba(251,180,18,1)]" : isEuroenergiaPage ? "bg-[#328251]" : "bg-cyan-500"
+  const buttonHover =
+    isHytterPage || isCabanasPage
+      ? "hover:bg-[rgba(251,180,18,0.8)]"
+      : isEuroenergiaPage
+        ? "hover:bg-[#27613f]"
+        : "hover:bg-cyan-600"
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-black/95 backdrop-blur-sm border-b border-gray-800">
       <div className="container mx-auto py-4 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-3 pl-4 cursor-pointer hover:opacity-80 transition-opacity">
+        <Link
+          href={isCabanasPage ? "/home-hytter" : "/"}
+          className="flex items-center gap-3 pl-4 cursor-pointer hover:opacity-80 transition-opacity"
+        >
           <Image src={logoSrc || "/placeholder.svg"} alt={logoAlt} width={50} height={50} className="object-contain" />
           <span className="font-bold text-base" style={{ color: brandColor }}>
-            {isHytterPage ? "" : isEuroenergiaPage ? "" : "Guadalupe Group S.A"}
+            {isHytterPage || isCabanasPage ? "" : isEuroenergiaPage ? "" : "Guadalupe Group S.A"}
           </span>
         </Link>
 

@@ -166,28 +166,6 @@ export default function CabanasPage() {
       badge: "Premium Pool",
       image: "/imghytter/modpil.png",
     },
-    {
-      name: "Módulos Comerciales",
-      size: "Personalizable",
-      description: "Creamos módulos para tu emprendimiento - Bar, Café, y más",
-      distribution: [
-        "Diseño según tipo de negocio",
-        "Proyecto Bar Río disponible",
-        "Plataformas superiores opcionales",
-        "Deck integrado",
-      ],
-      features: [
-        "Contenedores adaptados",
-        "Interiores de madera",
-        "Toldos retráctiles",
-        "Escaleras de acceso",
-        "Iluminación integrada",
-        "Listo para operar",
-        "Consultar modelos y diseños",
-      ],
-      badge: "Comercial",
-      image: "/imghytter/modcaf.png",
-    },
   ]
 
   return (
@@ -195,16 +173,24 @@ export default function CabanasPage() {
       <Header />
 
       {/* Hero Section */}
-      <section className="pt-32 pb-16 bg-gradient-to-b from-black to-background">
-        <div className="container mx-auto px-4">
+      <section className="relative pt-32 pb-16 overflow-hidden">
+        <Image src="/imghytter/modhel.png" alt="Cabañas Background" fill className="object-cover z-0" priority />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black/80 z-0" />
+
+        <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
-            <Badge className="mb-4 bg-cyan-500 text-black">Construcción Ecológica</Badge>
+            <Badge className="mb-4 bg-[rgba(251,180,18,1)] hover:bg-[rgba(251,180,18,0.8)] text-black">
+              Construcción Ecológica
+            </Badge>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 text-balance">Cabañas</h1>
-            <p className="text-xl text-muted-foreground mb-8 text-pretty">
+            <p className="text-xl text-white mb-8 text-pretty">
               Refugios naturales de madera que te conectan con la naturaleza. Diseñadas para ofrecer confort y
               sostenibilidad en perfecta armonía con el medio ambiente.
             </p>
-            <Button size="lg" className="bg-cyan-500 hover:bg-cyan-600 text-black rounded-full">
+            <Button
+              size="lg"
+              className="bg-[rgba(251,180,18,1)] hover:bg-[rgba(251,180,18,0.8)] text-black rounded-full"
+            >
               Explorar Diseños
             </Button>
           </div>
@@ -220,7 +206,7 @@ export default function CabanasPage() {
               return (
                 <Card key={feature.title} className="border-border">
                   <CardContent className="pt-6">
-                    <Icon className="w-12 h-12 mb-4 text-cyan-400" />
+                    <Icon className="w-12 h-12 mb-4 text-[rgba(251,180,18,1)]" />
                     <h3 className="text-xl font-bold mb-2">{feature.title}</h3>
                     <p className="text-muted-foreground text-sm">{feature.description}</p>
                   </CardContent>
@@ -234,7 +220,9 @@ export default function CabanasPage() {
       <section className="py-24 bg-muted/30">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <Badge className="mb-4 bg-cyan-500 text-black">Nuestros Modelos</Badge>
+            <Badge className="mb-4 bg-[rgba(251,180,18,1)] hover:bg-[rgba(251,180,18,0.8)] text-black">
+              Nuestros Modelos
+            </Badge>
             <h2 className="text-4xl font-bold mb-4">Catálogo de Cabañas</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
               Descubrí nuestros modelos de cabañas escandinavas, desde opciones accesibles hasta diseños premium con
@@ -261,9 +249,9 @@ export default function CabanasPage() {
                     <div className="flex items-start justify-between mb-4">
                       <div>
                         <h3 className="text-2xl font-bold mb-1">{model.name}</h3>
-                        <p className="text-cyan-500 font-semibold">{model.size}</p>
+                        <p className="text-[rgba(251,180,18,1)] font-semibold">{model.size}</p>
                       </div>
-                      <Badge variant="secondary" className="bg-cyan-500/10 text-cyan-500">
+                      <Badge variant="secondary" className="bg-[rgba(251,180,18,0.1)] text-[rgba(251,180,18,1)]">
                         {model.badge}
                       </Badge>
                     </div>
@@ -275,14 +263,16 @@ export default function CabanasPage() {
                       <ul className="space-y-1">
                         {model.features.map((feature, idx) => (
                           <li key={idx} className="text-sm text-muted-foreground flex items-start">
-                            <CheckCircle2 className="w-4 h-4 mr-2 text-cyan-500 flex-shrink-0 mt-0.5" />
+                            <CheckCircle2 className="w-4 h-4 mr-2 text-[rgba(251,180,18,1)] flex-shrink-0 mt-0.5" />
                             {feature}
                           </li>
                         ))}
                       </ul>
                     </div>
 
-                    <Button className="w-full bg-cyan-500 hover:bg-cyan-600 text-black">Más Información</Button>
+                    <Button className="w-full bg-[rgba(251,180,18,1)] hover:bg-[rgba(251,180,18,0.8)] text-black">
+                      Consultanos por modelo
+                    </Button>
                   </CardContent>
                 </div>
               </Card>
@@ -290,7 +280,10 @@ export default function CabanasPage() {
           </div>
 
           <div className="text-center mt-12">
-            <Button size="lg" className="bg-cyan-500 hover:bg-cyan-600 text-black rounded-full font-semibold">
+            <Button
+              size="lg"
+              className="bg-[rgba(251,180,18,1)] hover:bg-[rgba(251,180,18,0.8)] text-black rounded-full font-semibold"
+            >
               Cotizar Proyecto
             </Button>
           </div>

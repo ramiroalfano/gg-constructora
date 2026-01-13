@@ -66,7 +66,7 @@ export function UpcomingProjects() {
                     <Badge className="text-secondary-foreground bg-primary">{project.category}</Badge>
                   </div>
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
-                    {project.title === "Home Hytter" ? (
+                    {project.title === "Home Hytter" || project.title === "Cabañas" ? (
                       <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center gap-3 rounded-xl p-6 bg-card-foreground">
                         <Image
                           src="/images/logohy2.png"
@@ -77,10 +77,10 @@ export function UpcomingProjects() {
                         />
                         <span className="text-[rgb(251,180,18)] font-semibold text-lg">Visita Hytter</span>
                       </div>
-                    ) : project.title === "Home Euroenergia" ? (
+                    ) : project.title === "Home Euroenergia" || project.title === "Servicios" ? (
                       <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center gap-3 rounded-xl p-6 bg-card-foreground">
                         <Image
-                          src="/images/logoeu.png"
+                          src="/images/logoeu2.png"
                           alt="Euroenergia Logo"
                           width={120}
                           height={40}
@@ -96,7 +96,13 @@ export function UpcomingProjects() {
                   </div>
                 </div>
                 <CardContent className="p-6">
-                  <h3 className="text-2xl font-bold mb-3 text-balance group-hover:text-cyan-400 transition-colors">
+                  <h3
+                    className={`text-2xl font-bold mb-3 text-balance transition-colors ${
+                      project.title === "Home Hytter" || project.title === "Cabañas"
+                        ? "group-hover:text-[rgb(251,180,18)]"
+                        : "group-hover:text-[#328251]"
+                    }`}
+                  >
                     {project.title}
                   </h3>
                   <p className="text-muted-foreground mb-4 text-pretty">{project.description}</p>
