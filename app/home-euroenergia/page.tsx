@@ -1,6 +1,5 @@
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
-import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Sun, Wind, Phone, MapPin, Mail, ArrowRight } from "lucide-react"
@@ -67,9 +66,6 @@ export default function HomeEuroenergiaPage() {
               />
             </div>
             <p className="text-xl text-white mb-8 text-pretty">Impulsados por el sol, movidos por el viento</p>
-            <Button size="lg" className="bg-green-400 hover:bg-green-500 text-black rounded-full">
-              Más Información
-            </Button>
           </div>
         </div>
       </section>
@@ -119,6 +115,29 @@ export default function HomeEuroenergiaPage() {
               Dedicados al desarrollo de energías limpias y un mundo más sustentable
             </p>
           </div>
+
+          <Link href="/servicios" className="block max-w-4xl mx-auto mb-8 group">
+            <Card className="border-green-400/50 hover:border-green-400 transition-all hover:shadow-lg cursor-pointer">
+              <CardContent className="p-8">
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center gap-4">
+                    <div className="w-16 h-16 rounded-full bg-green-400/10 flex items-center justify-center flex-shrink-0">
+                      <Sun className="w-8 h-8 text-green-400" />
+                    </div>
+                    <div>
+                      <h3 className="text-2xl font-bold mb-2 group-hover:text-green-400 transition-colors">
+                        Ver Nuestros Servicios
+                      </h3>
+                      <p className="text-muted-foreground">
+                        Descubrí todos los servicios de energía renovable que ofrecemos
+                      </p>
+                    </div>
+                  </div>
+                  <ArrowRight className="w-8 h-8 text-green-400 group-hover:translate-x-2 transition-transform" />
+                </div>
+              </CardContent>
+            </Card>
+          </Link>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto mb-8">
             <Card className="border-green-400/50 hover:border-green-400 transition-colors">
@@ -181,29 +200,6 @@ export default function HomeEuroenergiaPage() {
               </CardContent>
             </Card>
           </div>
-
-          <Link href="/servicios" className="block max-w-4xl mx-auto mb-8 group">
-            <Card className="border-green-400/50 hover:border-green-400 transition-all hover:shadow-lg cursor-pointer">
-              <CardContent className="p-8">
-                <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-4">
-                    <div className="w-16 h-16 rounded-full bg-green-400/10 flex items-center justify-center flex-shrink-0">
-                      <Sun className="w-8 h-8 text-green-400" />
-                    </div>
-                    <div>
-                      <h3 className="text-2xl font-bold mb-2 group-hover:text-green-400 transition-colors">
-                        Ver Nuestros Servicios
-                      </h3>
-                      <p className="text-muted-foreground">
-                        Descubrí todos los servicios de energía renovable que ofrecemos
-                      </p>
-                    </div>
-                  </div>
-                  <ArrowRight className="w-8 h-8 text-green-400 group-hover:translate-x-2 transition-transform" />
-                </div>
-              </CardContent>
-            </Card>
-          </Link>
 
           <Card className="bg-gradient-to-r from-green-500 to-emerald-500 border-0 text-black max-w-4xl mx-auto">
             <CardContent className="p-8 text-center">
