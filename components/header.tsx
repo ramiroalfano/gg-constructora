@@ -60,7 +60,7 @@ export function Header() {
     <header className="fixed top-0 left-0 right-0 z-50 bg-black/95 backdrop-blur-sm border-b border-gray-800">
       <div className="container mx-auto py-4 flex items-center justify-between">
         <Link
-          href={isCabanasPage ? "/home-hytter" : isServiciosPage ? "/home-euroenergia" : "/"}
+          href={isHytterPage || isCabanasPage ? "/home-hytter" : isEuroenergiaPage || isServiciosPage ? "/home-euroenergia" : "/"}
           className="flex items-center gap-3 pl-4 cursor-pointer hover:opacity-80 transition-opacity"
         >
           <Image src={logoSrc || "/placeholder.svg"} alt={logoAlt} width={50} height={50} className="object-contain" />
@@ -84,7 +84,7 @@ export function Header() {
             <DropdownMenuContent className="bg-black/95 backdrop-blur-sm border-black text-white">
               <DropdownMenuItem asChild>
                 <Link href="/home-hytter" className="cursor-pointer">
-                  Hytter
+                  Hytter S.A.
                 </Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
@@ -140,7 +140,7 @@ export function Header() {
                 className={`text-sm text-gray-300 hover:${hoverColor} transition-colors pl-2`}
                 onClick={() => setIsMenuOpen(false)}
               >
-                Home Hytter
+                Hytter S.A.
               </Link>
               <Link
                 href="/cabanas"
@@ -154,7 +154,7 @@ export function Header() {
                 className={`text-sm text-gray-300 hover:${hoverColor} transition-colors pl-2`}
                 onClick={() => setIsMenuOpen(false)}
               >
-                Home Euroenergia
+                Euroenergia
               </Link>
               <Link
                 href="/servicios"

@@ -49,12 +49,18 @@ export function About() {
           <div>
             <h3 className="text-3xl font-bold mb-4">Nuestra Misión</h3>
             <p className="text-muted-foreground mb-4">
-              Utilizar la mejor calidad en los materiales de construccion, eficiencia, responsabilidad y confianza
+              somos una nueva generación de constructores con
+fuerte arraigo en las ideas del cuidado de nuestro planeta.
+Utilizamos técnicas de protección y tratamiento en todos nuestros
+proyectos habitacionales. Proponemos un modelo de arquitectura
+exclusivo en el país, que se centra en la sustentabilidad, la ecología y
+la perdurabilidad en el tiempo. 
             </p>
             <h3 className="text-3xl font-bold mb-4 mt-8">Nuestra Visión</h3>
             <p className="text-muted-foreground">
-              Ser la constructora más reconocida por su innovación, calidad y compromiso con el desarrollo sostenible en
-              la región.
+              Brindar una solución en tiempo real al déficit habitacional imperante 
+de estos tiempos, entendemos que nuestras casas son una respuesta
+rápida, segura y accesible.
             </p>
           </div>
           <div className="relative h-96 rounded-lg overflow-hidden">

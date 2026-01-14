@@ -216,24 +216,23 @@ export default function HomeHytterPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70 z-0" />
 
         {/* Content Container */}
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-4xl mx-auto text-center">
-            {/* Logo */}
-            <div className="mb-8 flex justify-center">
-              <Image
-                src="/images/logohy2.png"
-                alt="Logo Hytter"
-                width={300}
-                height={150}
-                className="object-contain drop-shadow-2xl"
-              />
-            </div>
+        <div className="container mx-auto px-4 relative z-10 h-full flex flex-col justify-between">
+          {/* Logo - Top Left */}
+          <div className="mb-8">
+            <Image
+              src="/images/logohy2.png"
+              alt="Logo Hytter"
+              width={300}
+              height={150}
+              className="object-contain drop-shadow-2xl"
+            />
+          </div>
 
-            {/* Text Content */}
+          {/* Text Content - Centered Bottom */}
+          <div className="max-w-4xl mx-auto text-center pb-16">
             <Badge className="mb-4 bg-cyan-500 text-black">Vivienda Modular</Badge>
 
             <p className="text-xl text-white/90 mb-8 text-pretty">Construimos mas que cabañas, Construimos historias</p>
-            {/* Solicitar Cotización button removed */}
           </div>
         </div>
       </section>

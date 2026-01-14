@@ -106,16 +106,6 @@ export default function HomeEuroenergiaPage() {
         </div>
       </section>
 
-      {/* Contact Information Section */}
-      <section className="py-24">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold mb-4">Contáctanos</h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Dedicados al desarrollo de energías limpias y un mundo más sustentable
-            </p>
-          </div>
-
           <Link href="/servicios" className="block max-w-4xl mx-auto mb-8 group">
             <Card className="border-green-400/50 hover:border-green-400 transition-all hover:shadow-lg cursor-pointer">
               <CardContent className="p-8">
@@ -138,6 +128,16 @@ export default function HomeEuroenergiaPage() {
               </CardContent>
             </Card>
           </Link>
+
+      {/* Contact Information Section */}
+      <section className="py-24">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">Contáctanos</h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              Dedicados al desarrollo de energías limpias y un mundo más sustentable
+            </p>
+          </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto mb-8">
             <Card className="border-green-400/50 hover:border-green-400 transition-colors">

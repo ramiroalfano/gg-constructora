@@ -7,11 +7,11 @@ import Image from "next/image"
 export function UpcomingProjects() {
   const projects = [
     {
-      title: "Home Hytter",
+      title: "Hytter S.A.",
       location: "Construcciones Modulares",
       category: "Vivienda Modular",
       description: "Cabañas escandinavas unicas en el mercado, Ecofriendly y con la mas alta calidad.",
-      image: "/images/hy.jpeg",
+      image: "/images/hylogo2.png",
       href: "/home-hytter",
     },
     {
@@ -27,7 +27,7 @@ export function UpcomingProjects() {
       location: "Eficiencia Energética",
       category: "Energía Renovable",
       description: "Soluciones de energía renovable para hogares sostenibles con tecnología europea de vanguardia.",
-      image: "/images/be601da691b22ffb6e57dd9cb30dd719-20-281-29.jpg",
+      image: "/images/eelogo.png",
       href: "/home-euroenergia",
     },
     {
@@ -35,7 +35,7 @@ export function UpcomingProjects() {
       location: "Soluciones Integrales",
       category: "Construcción",
       description:
-        "Servicios completos de construcción, diseño y consultoría para proyectos residenciales y comerciales.",
+        "Nuestros servicios de energia renovable.",
       image: "/images/be601da691b22ffb6e57dd9cb30dd719-20-281-29.jpg",
       href: "/servicios",
     },
@@ -47,7 +47,7 @@ export function UpcomingProjects() {
         <div className="max-w-3xl mx-auto text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-balance">Nuestras Especialidades</h2>
           <p className="text-lg text-muted-foreground text-pretty">
-            Descubre las áreas en las que nos especializamos y como podemos ayudarte a construir tu proyecto.
+            Descubre las areas en las que nos especializamos y como podemos ayudarte a contruir tu proyecto.
           </p>
         </div>
 
@@ -65,7 +65,7 @@ export function UpcomingProjects() {
                     <Badge className="text-secondary-foreground bg-primary">{project.category}</Badge>
                   </div>
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
-                    {project.title === "Home Hytter" || project.title === "Cabañas" ? (
+                    {project.title === "Hytter S.A." || project.title === "Cabañas" ? (
                       <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center gap-3 rounded-xl p-6 bg-card-foreground">
                         <Image
                           src="/images/logohy2.png"
@@ -97,7 +97,7 @@ export function UpcomingProjects() {
                 <CardContent className="p-6">
                   <h3
                     className={`text-2xl font-bold mb-3 text-balance transition-colors ${
-                      project.title === "Home Hytter" || project.title === "Cabañas"
+                      project.title === "Hytter S.A." || project.title === "Cabañas"
                         ? "group-hover:text-[rgb(251,180,18)]"
                         : "group-hover:text-[#328251]"
                     }`}
