@@ -8,7 +8,7 @@ export function UpcomingProjects() {
   const projects = [
     {
       title: "Hytter S.A.",
-      location: "Construcciones Modulares",
+      location: "Cabañas escandinavas",
       category: "Vivienda Modular",
       description: "Cabañas escandinavas unicas en el mercado, Ecofriendly y con la mas alta calidad.",
       image: "/images/hylogo2.png",

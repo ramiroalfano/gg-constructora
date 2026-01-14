@@ -95,19 +95,7 @@ export function Contact() {
           <div className="grid md:grid-cols-2 gap-8 mt-8">
             <Card className="shadow-lg md:col-span-2">
               <CardContent className="p-8">
-                <div className="flex items-start gap-4">
-                  <div className="w-14 h-14 rounded-full bg-cyan-500/10 flex items-center justify-center flex-shrink-0">
-                    <Building className="w-7 h-7 text-cyan-500" />
-                  </div>
-                  <div>
-                    <div className="font-bold text-xl mb-2">Acerca de Guadalupe Group</div>
-                    <div className="text-muted-foreground text-base leading-relaxed">
-                      Somos una empresa constructora con amplia experiencia en proyectos residenciales, comerciales e
-                      industriales. Nuestro compromiso es entregar obras de calidad, cumpliendo con los más altos
-                      estándares de seguridad y sostenibilidad. Contáctanos para discutir tu próximo proyecto.
-                    </div>
-                  </div>
-                </div>
+                
               </CardContent>
             </Card>
           </div>

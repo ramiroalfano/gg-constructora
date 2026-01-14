@@ -268,7 +268,7 @@ export default function HomeHytterPage() {
             {/* Content Side */}
             <div className="space-y-6">
               <Badge className="bg-[rgba(251,180,18,1)] text-black">Nuestros Modelos</Badge>
-              <h2 className="text-4xl font-bold">Catálogo Hytter</h2>
+              <h2 className="text-4xl font-bold"> Nuestras Cabañas</h2>
               <p className="text-muted-foreground text-lg">
                 Descubrí nuestros modelos de cabañas escandinavas, desde opciones accesibles hasta diseños premium con
                 tecnología de vanguardia

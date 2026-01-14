@@ -86,7 +86,7 @@ export default function CabanasPage() {
     },
     {
       name: "Modelo Helsinki",
-      size: "Compacto",
+      size: "Personalizable",
       description:
         "Vivienda inspirada enlos entornos minimalistas nórdicos, ideales para disfrutar unas vacaciones rodeados de naturaleza.",
       features: [
@@ -107,7 +107,7 @@ export default function CabanasPage() {
     },
     {
       name: "Modelo Lodge",
-      size: "Amplio",
+      size: "Personalizable",
       description:
         "Su diseño está inspirado en las casas vikingas, las cuales eran construidas con madera de barcos y en su entrada tenian las partes mas importantes de los mismas.",
       features: [
@@ -128,7 +128,7 @@ export default function CabanasPage() {
     },
     {
       name: "Modelo Cloe",
-      size: "Modular",
+      size: "Venta por Unidad",
       description: "Dormis exclusivos para Camping y Glamping.",
       features: [
         "Construidos en su totalidad con hormigón H-30.",
@@ -145,9 +145,9 @@ export default function CabanasPage() {
       image: "/imghytter/modcam.png",
     },
     {
-      name: "NATATORIOS EXCLUSIVOS Y A MEDIDA",
+      name: "Modelo Glomma",
       size: "20 FT / 40 FT",
-      description: "Modelo Glomma",
+      description: "NATATORIOS EXCLUSIVOS Y A MEDIDA",
       features: [
         "20 FT: 2.44m ancho x 6m largo x 2.59m alto",
         "40 FT: 2.44m ancho x 12m largo x 2.59m alto",
@@ -200,7 +200,7 @@ export default function CabanasPage() {
             <Badge className="mb-4 bg-[rgba(251,180,18,1)] hover:bg-[rgba(251,180,18,0.8)] text-black">
               Nuestros Modelos
             </Badge>
-            <h2 className="text-4xl font-bold mb-4">Catálogo de Cabañas</h2>
+            <h2 className="text-4xl font-bold mb-4">Nuestras Cabañas</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
               Descubrí nuestros modelos de cabañas escandinavas, desde opciones accesibles hasta diseños premium con
               tecnología de vanguardia
