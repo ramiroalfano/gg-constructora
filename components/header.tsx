@@ -15,11 +15,17 @@ export function Header() {
   const isHytterPage = pathname === "/home-hytter"
   const isEuroenergiaPage = pathname === "/home-euroenergia"
   const isCabanasPage = pathname === "/cabanas"
+  const isServiciosPage = pathname === "/servicios"
 
 <<<<<<< Updated upstream
   const logoSrc =
-    isHytterPage || isCabanasPage ? "/images/logohy2.png" : isEuroenergiaPage ? "/images/logoeu2.png" : "/images/2.png"
+    isHytterPage || isCabanasPage
+      ? "/images/logohy2.png"
+      : isEuroenergiaPage || isServiciosPage
+        ? "/images/logoeu2.png"
+        : "/images/2.png"
   const logoAlt =
+<<<<<<< HEAD
     isHytterPage || isCabanasPage ? "Logo Hytter" : isEuroenergiaPage ? "Logo Euroenergia" : "Guadalupe Group Logo"
 =======
   const logoSrc = isHytterPage
@@ -29,22 +35,37 @@ export function Header() {
       : "/images/logo-gg-2.png"
   const logoAlt = isHytterPage ? "Logo Hytter" : isEuroenergiaPage ? "Logo Euroenergia" : "Guadalupe Group Logo"
 >>>>>>> Stashed changes
+=======
+    isHytterPage || isCabanasPage
+      ? "Logo Hytter"
+      : isEuroenergiaPage || isServiciosPage
+        ? "Logo Euroenergia"
+        : "Guadalupe Group Logo"
+>>>>>>> 61592f90cf1e08fd40bd552bf390f78735899afe
 
   // Color schemes for different pages
   const brandColor =
     isHytterPage || isCabanasPage
       ? "rgba(251,180,18,1)"
-      : isEuroenergiaPage
+      : isEuroenergiaPage || isServiciosPage
         ? "rgba(134,239,172,1)"
         : "rgba(11,190,240,1)"
   const hoverColor =
-    isHytterPage || isCabanasPage ? "text-[rgba(251,180,18,1)]" : isEuroenergiaPage ? "text-green-300" : "text-cyan-400"
+    isHytterPage || isCabanasPage
+      ? "text-[rgba(251,180,18,1)]"
+      : isEuroenergiaPage || isServiciosPage
+        ? "text-green-300"
+        : "text-cyan-400"
   const buttonBg =
-    isHytterPage || isCabanasPage ? "bg-[rgba(251,180,18,1)]" : isEuroenergiaPage ? "bg-[#328251]" : "bg-cyan-500"
+    isHytterPage || isCabanasPage
+      ? "bg-[rgba(251,180,18,1)]"
+      : isEuroenergiaPage || isServiciosPage
+        ? "bg-[#328251]"
+        : "bg-cyan-500"
   const buttonHover =
     isHytterPage || isCabanasPage
       ? "hover:bg-[rgba(251,180,18,0.8)]"
-      : isEuroenergiaPage
+      : isEuroenergiaPage || isServiciosPage
         ? "hover:bg-[#27613f]"
         : "hover:bg-cyan-600"
 
@@ -52,12 +73,12 @@ export function Header() {
     <header className="fixed top-0 left-0 right-0 z-50 bg-black/95 backdrop-blur-sm border-b border-gray-800">
       <div className="container mx-auto py-4 flex items-center justify-between">
         <Link
-          href={isCabanasPage ? "/home-hytter" : "/"}
+          href={isCabanasPage ? "/home-hytter" : isServiciosPage ? "/home-euroenergia" : "/"}
           className="flex items-center gap-3 pl-4 cursor-pointer hover:opacity-80 transition-opacity"
         >
           <Image src={logoSrc || "/placeholder.svg"} alt={logoAlt} width={50} height={50} className="object-contain" />
           <span className="font-bold text-base" style={{ color: brandColor }}>
-            {isHytterPage || isCabanasPage ? "" : isEuroenergiaPage ? "" : "Guadalupe Group S.A"}
+            {isHytterPage || isCabanasPage ? "" : isEuroenergiaPage || isServiciosPage ? "" : "Guadalupe Group S.A"}
           </span>
         </Link>
 
@@ -104,7 +125,7 @@ export function Header() {
 
         <div className="pr-4">
           <Button className={`hidden md:flex rounded-3xl ${buttonBg} ${buttonHover} text-black`} size="sm">
-            Cotizar Proyecto
+            Contactanos
           </Button>
         </div>
 
@@ -165,7 +186,7 @@ export function Header() {
               Contacto
             </Link>
             <Button size="sm" className={`w-full ${buttonBg} ${buttonHover} text-black`}>
-              Cotizar Proyecto
+              Contactanos
             </Button>
           </div>
         </nav>
