@@ -232,15 +232,8 @@ export default function HomeHytterPage() {
             {/* Text Content */}
             <Badge className="mb-4 bg-cyan-500 text-black">Vivienda Modular</Badge>
 
-            <p className="text-xl text-white/90 mb-8 text-pretty">
-              Construimos mas que cabañas, Construimos historias
-            </p>
-            <Button
-              size="lg"
-              className="bg-[rgba(251,180,18,1)] hover:bg-[rgba(251,180,18,0.9)] text-black rounded-full font-semibold"
-            >
-              Solicitar Cotización
-            </Button>
+            <p className="text-xl text-white/90 mb-8 text-pretty">Construimos mas que cabañas, Construimos historias</p>
+            {/* Solicitar Cotización button removed */}
           </div>
         </div>
       </section>

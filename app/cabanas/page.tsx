@@ -188,12 +188,6 @@ export default function CabanasPage() {
               Refugios naturales de madera que te conectan con la naturaleza. Diseñadas para ofrecer confort y
               sostenibilidad en perfecta armonía con el medio ambiente.
             </p>
-            <Button
-              size="lg"
-              className="bg-[rgba(251,180,18,1)] hover:bg-[rgba(251,180,18,0.8)] text-black rounded-full"
-            >
-              Explorar Diseños
-            </Button>
           </div>
         </div>
       </section>

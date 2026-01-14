@@ -3,7 +3,7 @@ import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Sun, Wind, Cable, Wrench, ParkingCircle, CheckCircle } from "lucide-react"
+import { Sun, Wind, Cable, Wrench, ParkingCircle, CheckCircle, MessageCircle } from "lucide-react"
 import Image from "next/image"
 
 export default function ServiciosPage() {
@@ -72,18 +72,28 @@ export default function ServiciosPage() {
       <Header />
 
       {/* Hero Section */}
-      <section className="pt-32 pb-16 bg-gradient-to-b from-black to-background">
-        <div className="container mx-auto px-4">
+      <section className="relative pt-32 pb-32 min-h-[600px] flex items-center">
+        <Image
+          src="/images/be601da691b22ffb6e57dd9cb30dd719.jpg"
+          alt="Energías renovables"
+          fill
+          className="object-cover"
+          priority
+          style={{
+            objectPosition: "center",
+          }}
+        />
+        {/* Gradient Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/70 z-0" />
+
+        <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="mb-4 bg-[#328251] text-white">Energías Renovables</Badge>
-            <h1 className="text-5xl md:text-7xl font-bold mb-6 text-balance">Servicios Euroenergia</h1>
-            <p className="text-xl text-muted-foreground mb-8 text-pretty">
+            <h1 className="text-5xl md:text-7xl font-bold mb-6 text-balance text-white">Servicios Euroenergia</h1>
+            <p className="text-xl text-white/90 mb-8 text-pretty">
               Impulsados por el sol, movidos por el viento. Soluciones integrales en energía fotovoltaica y eólica para
               un mundo más sustentable.
             </p>
-            <Button size="lg" className="bg-[#328251] hover:bg-[#27613f] text-white rounded-full">
-              Solicitar Cotización
-            </Button>
           </div>
         </div>
       </section>
@@ -167,7 +177,11 @@ export default function ServiciosPage() {
                           </div>
                           <h3 className="text-xl font-bold">{service.title}</h3>
                         </div>
-                        <p className="text-muted-foreground leading-relaxed">{service.description}</p>
+                        <p className="text-muted-foreground leading-relaxed mb-4">{service.description}</p>
+                        <Button className="bg-[#328251] hover:bg-[#27613f] text-white">
+                          <MessageCircle className="w-4 h-4 mr-2" />
+                          Contactanos
+                        </Button>
                       </div>
                     </div>
                   </CardContent>

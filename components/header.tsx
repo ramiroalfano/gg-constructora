@@ -21,7 +21,7 @@ export function Header() {
     isHytterPage || isCabanasPage
       ? "/images/logohy2.png"
       : isEuroenergiaPage || isServiciosPage
-        ? "/images/logoeu2.png"
+        ? "/images/eelogo-clean.png"
         : "/images/2.png"
   const logoAlt =
     isHytterPage || isCabanasPage
