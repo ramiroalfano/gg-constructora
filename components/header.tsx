@@ -17,7 +17,6 @@ export function Header() {
   const isCabanasPage = pathname === "/cabanas"
   const isServiciosPage = pathname === "/servicios"
 
-<<<<<<< Updated upstream
   const logoSrc =
     isHytterPage || isCabanasPage
       ? "/images/logohy2.png"
@@ -25,23 +24,11 @@ export function Header() {
         ? "/images/logoeu2.png"
         : "/images/2.png"
   const logoAlt =
-<<<<<<< HEAD
-    isHytterPage || isCabanasPage ? "Logo Hytter" : isEuroenergiaPage ? "Logo Euroenergia" : "Guadalupe Group Logo"
-=======
-  const logoSrc = isHytterPage
-    ? "/images/logohy2.png"
-    : isEuroenergiaPage
-      ? "/images/logoeu2.png"
-      : "/images/logo-gg-2.png"
-  const logoAlt = isHytterPage ? "Logo Hytter" : isEuroenergiaPage ? "Logo Euroenergia" : "Guadalupe Group Logo"
->>>>>>> Stashed changes
-=======
     isHytterPage || isCabanasPage
       ? "Logo Hytter"
       : isEuroenergiaPage || isServiciosPage
         ? "Logo Euroenergia"
         : "Guadalupe Group Logo"
->>>>>>> 61592f90cf1e08fd40bd552bf390f78735899afe
 
   // Color schemes for different pages
   const brandColor =
