@@ -28,21 +28,21 @@ export default function ServiciosPage() {
       title: "Panelería Solar",
       description:
         "Creamos soluciones fotovoltaicas de alta calidad, diseñadas para ofrecer el máximo rendimiento energético y una larga vida útil. Seleccionamos e instalamos paneles de última generación que permiten una captación solar eficiente, adaptándose a proyectos de autoconsumo industrial, a infraestructuras destinadas a la inyección a red y a proyectos habitacionales.",
-      image: "/solar-panels-installation-on-roof.jpg",
+      image: "/images/sectors/paneles2.png",
     },
     {
       icon: Wind,
       title: "Molinos Eólicos",
       description:
         "Nuestra línea de molinos eólicos ofrece soluciones eficientes para la generación de energía renovable a partir del viento. Diseñamos e implementamos sistemas eólicos adaptados a las condiciones específicas de cada emplazamiento, tanto para proyectos de autoconsumo como para instalaciones de mayor escala orientadas a la inyección a red. Trabajamos con tecnología fiable y de alto rendimiento, garantizando una producción energética estable, segura y sostenible a largo plazo.",
-      image: "/wind-turbines-renewable-energy.jpg",
+      image: "/images/sectors/molino.jpg",
     },
     {
       icon: Cable,
       title: "Instalación a través de Sistema de Cableado",
       description:
         "Construimos la instalación a través de sistemas de cableado diseñados para garantizar una distribución eléctrica segura, eficiente y duradera. Planificamos y ejecutamos el tendido de cables conforme a normativas IRAM, ISO, UE, optimizando la distribución de energía desde los sistemas de generación hasta los puntos de consumo e inyección a red. Aseguramos una integración ordenada y eficaz que maximiza el rendimiento y la seguridad de cada instalación.",
-      image: "/electrical-cable-installation-industrial.jpg",
+      image: "/images/sectors/cable.jpeg",
     },
     {
       icon: Wrench,
