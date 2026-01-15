@@ -266,7 +266,7 @@ export default function CabanasPage() {
         </div>
       </section>
 
-      <Footer />
+      <Footer variant="hytter" />
     </div>
   )
 }

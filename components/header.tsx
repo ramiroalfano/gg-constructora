@@ -60,7 +60,13 @@ export function Header() {
     <header className="fixed top-0 left-0 right-0 z-50 bg-black/95 backdrop-blur-sm border-b border-gray-800">
       <div className="container mx-auto py-4 flex items-center justify-between">
         <Link
-          href={isHytterPage || isCabanasPage ? "/home-hytter" : isEuroenergiaPage || isServiciosPage ? "/home-euroenergia" : "/"}
+          href={
+            isHytterPage || isCabanasPage
+              ? "/home-hytter"
+              : isEuroenergiaPage || isServiciosPage
+                ? "/home-euroenergia"
+                : "/"
+          }
           className="flex items-center gap-3 pl-4 cursor-pointer hover:opacity-80 transition-opacity"
         >
           <Image src={logoSrc || "/placeholder.svg"} alt={logoAlt} width={50} height={50} className="object-contain" />
@@ -83,22 +89,22 @@ export function Header() {
             </DropdownMenuTrigger>
             <DropdownMenuContent className="bg-black/95 backdrop-blur-sm border-black text-white">
               <DropdownMenuItem asChild>
-                <Link href="/home-hytter" className="cursor-pointer">
+                <Link href="/home-hytter" className="cursor-pointer hover:text-black transition-colors">
                   Hytter S.A.
                 </Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
-                <Link href="/cabanas" className="cursor-pointer">
+                <Link href="/cabanas" className="cursor-pointer hover:text-black transition-colors">
                   Cabañas
                 </Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
-                <Link href="/home-euroenergia" className="cursor-pointer">
+                <Link href="/home-euroenergia" className="cursor-pointer hover:text-black transition-colors">
                   Euroenergia
                 </Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
-                <Link href="/servicios" className="cursor-pointer">
+                <Link href="/servicios" className="cursor-pointer hover:text-black transition-colors">
                   Servicios
                 </Link>
               </DropdownMenuItem>

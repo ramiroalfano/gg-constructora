@@ -1,7 +1,29 @@
 import { Facebook, Instagram } from "lucide-react"
 import Image from "next/image"
+import Link from "next/link"
 
-export function Footer() {
+interface FooterProps {
+  variant?: "guadalupe" | "hytter" | "euroenergia"
+}
+
+export function Footer({ variant = "guadalupe" }: FooterProps) {
+  const socialLinks = {
+    guadalupe: {
+      facebook: "https://www.facebook.com/profile.php?id=61585206953177",
+      instagram: "https://www.instagram.com/gg_construccionessa/",
+    },
+    hytter: {
+      facebook: "https://www.facebook.com/hyttersass/",
+      instagram: "https://www.instagram.com/hytterconstrucciones/",
+    },
+    euroenergia: {
+      facebook: "https://www.facebook.com/profile.php?id=61585953164332",
+      instagram: "https://www.instagram.com/euroenergia1/",
+    },
+  }
+
+  const currentLinks = socialLinks[variant]
+
   return (
     <footer className="text-primary-foreground py-12 bg-[rgba(1,1,1,1)]">
       <div className="container mx-auto px-4">
@@ -18,52 +40,39 @@ export function Footer() {
             <h4 className="font-semibold mb-4">Empresa</h4>
             <ul className="space-y-2 text-sm text-primary-foreground/80">
               <li>
-                <a href="#nosotros" className="hover:text-primary-foreground transition-colors">
+                <a href="#about" className="hover:text-primary-foreground transition-colors">
                   Nosotros
-                </a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-primary-foreground transition-colors">
-                  Equipo
-                </a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-primary-foreground transition-colors">
-                  Certificaciones
-                </a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-primary-foreground transition-colors">
-                  Carreras
                 </a>
               </li>
             </ul>
           </div>
 
           <div>
-            <h4 className="font-semibold mb-4">Nosotros</h4>
+            <h4 className="font-semibold mb-4">Servicios</h4>
             <ul className="space-y-2 text-sm text-primary-foreground/80">
               <li>
-                <a href="#realizados" className="hover:text-primary-foreground transition-colors flex items-center gap-2">
+                <Link
+                  href="/home-hytter"
+                  className="hover:text-primary-foreground transition-colors flex items-center gap-2"
+                >
                   <Image src="/images/logohy.png" alt="Hytter Logo" width={24} height={24} className="object-contain" />
                   Hytter
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#futuros" className="hover:text-primary-foreground transition-colors flex items-center gap-2">
-                  <Image src="/images/logoeu2.png" alt="Euroenergia Logo" width={24} height={24} className="object-contain" />
+                <Link
+                  href="/home-euroenergia"
+                  className="hover:text-primary-foreground transition-colors flex items-center gap-2"
+                >
+                  <Image
+                    src="/images/logoeu2.png"
+                    alt="Euroenergia Logo"
+                    width={24}
+                    height={24}
+                    className="object-contain"
+                  />
                   Euroenergia
-                </a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-primary-foreground transition-colors">
-                  Cabañas
-                </a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-primary-foreground transition-colors">
-                  Servicios
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -71,28 +80,32 @@ export function Footer() {
           <div>
             <h4 className="font-semibold mb-4">Síguenos</h4>
             <div className="flex gap-4">
-              <a
-                href="https://facebook.com/GuadalupeGroupConstrucciones"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full bg-primary-foreground/10 hover:bg-primary-foreground/20 flex items-center justify-center transition-colors"
-              >
-                <Facebook className="w-5 h-5" />
-              </a>
-              <a
-                href="https://instagram.com/gg_construccionessa"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full bg-primary-foreground/10 hover:bg-primary-foreground/20 flex items-center justify-center transition-colors"
-              >
-                <Instagram className="w-5 h-5" />
-              </a>
+              {currentLinks.facebook && (
+                <a
+                  href={currentLinks.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-10 h-10 rounded-full bg-primary-foreground/10 hover:bg-primary-foreground/20 flex items-center justify-center transition-colors"
+                >
+                  <Facebook className="w-5 h-5" />
+                </a>
+              )}
+              {currentLinks.instagram && (
+                <a
+                  href={currentLinks.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-10 h-10 rounded-full bg-primary-foreground/10 hover:bg-primary-foreground/20 flex items-center justify-center transition-colors"
+                >
+                  <Instagram className="w-5 h-5" />
+                </a>
+              )}
             </div>
           </div>
         </div>
 
         <div className="border-t border-primary-foreground/10 pt-8 text-center text-sm text-primary-foreground/60">
-          <p>© 2025 ProBuild Constructora. Todos los derechos reservados.</p>
+          <p>© Guadalupe Group. Todos los derechos reservados.</p>
         </div>
       </div>
     </footer>

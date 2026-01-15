@@ -14,7 +14,7 @@ export default function Page() {
       <About />
       <UpcomingProjects />
       <Contact />
-      <Footer />
+      <Footer variant="guadalupe" />
       <WhatsAppButton />
     </main>
   )

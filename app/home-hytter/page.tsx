@@ -286,7 +286,7 @@ export default function HomeHytterPage() {
         </div>
       </section>
 
-      <Footer />
+      <Footer variant="hytter" />
 
       <WhatsAppButtonHytter />
     </div>

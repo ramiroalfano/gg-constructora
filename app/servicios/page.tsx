@@ -209,7 +209,7 @@ export default function ServiciosPage() {
         </div>
       </section>
 
-      <Footer />
+      <Footer variant="euroenergia" />
     </div>
   )
 }

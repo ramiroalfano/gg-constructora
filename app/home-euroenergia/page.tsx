@@ -106,28 +106,28 @@ export default function HomeEuroenergiaPage() {
         </div>
       </section>
 
-          <Link href="/servicios" className="block max-w-4xl mx-auto mb-8 group">
-            <Card className="border-green-400/50 hover:border-green-400 transition-all hover:shadow-lg cursor-pointer">
-              <CardContent className="p-8">
-                <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-4">
-                    <div className="w-16 h-16 rounded-full bg-green-400/10 flex items-center justify-center flex-shrink-0">
-                      <Sun className="w-8 h-8 text-green-400" />
-                    </div>
-                    <div>
-                      <h3 className="text-2xl font-bold mb-2 group-hover:text-green-400 transition-colors">
-                        Ver Nuestros Servicios
-                      </h3>
-                      <p className="text-muted-foreground">
-                        Descubrí todos los servicios de energía renovable que ofrecemos
-                      </p>
-                    </div>
-                  </div>
-                  <ArrowRight className="w-8 h-8 text-green-400 group-hover:translate-x-2 transition-transform" />
+      <Link href="/servicios" className="block max-w-4xl mx-auto mb-8 group">
+        <Card className="border-green-400/50 hover:border-green-400 transition-all hover:shadow-lg cursor-pointer">
+          <CardContent className="p-8">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-4">
+                <div className="w-16 h-16 rounded-full bg-green-400/10 flex items-center justify-center flex-shrink-0">
+                  <Sun className="w-8 h-8 text-green-400" />
                 </div>
-              </CardContent>
-            </Card>
-          </Link>
+                <div>
+                  <h3 className="text-2xl font-bold mb-2 group-hover:text-green-400 transition-colors">
+                    Ver Nuestros Servicios
+                  </h3>
+                  <p className="text-muted-foreground">
+                    Descubrí todos los servicios de energía renovable que ofrecemos
+                  </p>
+                </div>
+              </div>
+              <ArrowRight className="w-8 h-8 text-green-400 group-hover:translate-x-2 transition-transform" />
+            </div>
+          </CardContent>
+        </Card>
+      </Link>
 
       {/* Contact Information Section */}
       <section className="py-24">
@@ -212,7 +212,7 @@ export default function HomeEuroenergiaPage() {
         </div>
       </section>
 
-      <Footer />
+      <Footer variant="euroenergia" />
     </div>
   )
 }
