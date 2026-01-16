@@ -80,11 +80,15 @@ export function Header() {
             Inicio
           </Link>
 
+          <Link href="/#nosotros" className={`text-sm text-gray-300 hover:${hoverColor} transition-colors`}>
+            Nosotros
+          </Link>
+
           <DropdownMenu>
             <DropdownMenuTrigger
               className={`flex items-center gap-1 text-sm text-gray-300 hover:${hoverColor} transition-colors outline-none`}
             >
-              Nosotros
+              Nuestras Marcas
               <ChevronDown className="w-4 h-4" />
             </DropdownMenuTrigger>
             <DropdownMenuContent className="bg-black/95 backdrop-blur-sm border-black text-white">
@@ -117,7 +121,11 @@ export function Header() {
         </nav>
 
         <div className="pr-4">
-          <Link href="https://wa.me/5491234567890" target="_blank" rel="noopener noreferrer">
+          <Link
+            href="https://wa.me/5491234567890?text=Hola,%20me%20gustaría%20obtener%20más%20información"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <Button className={`hidden md:flex rounded-3xl ${buttonBg} ${buttonHover} text-black`} size="sm">
               Contactanos
             </Button>
@@ -141,8 +149,16 @@ export function Header() {
               Inicio
             </Link>
 
+            <Link
+              href="/#nosotros"
+              className={`text-sm text-gray-300 hover:${hoverColor} transition-colors`}
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Nosotros
+            </Link>
+
             <div className="flex flex-col gap-2 pl-2">
-              <span className="text-sm text-gray-400 font-semibold">Nosotros:</span>
+              <span className="text-sm text-gray-400 font-semibold">Nuestras Marcas:</span>
               <Link
                 href="/home-hytter"
                 className={`text-sm text-gray-300 hover:${hoverColor} transition-colors pl-2`}
@@ -180,7 +196,11 @@ export function Header() {
             >
               Contacto
             </Link>
-            <Link href="https://wa.me/5491234567890" target="_blank" rel="noopener noreferrer">
+            <Link
+              href="https://wa.me/5491234567890?text=Hola,%20me%20gustaría%20obtener%20más%20información"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <Button size="sm" className={`w-full ${buttonBg} ${buttonHover} text-black`}>
                 Contactanos
               </Button>
