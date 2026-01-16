@@ -2,7 +2,6 @@
 
 import { useState } from "react"
 import { usePathname } from "next/navigation"
-import { Button } from "@/components/ui/button"
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu"
 import { Menu, X, ChevronDown } from "lucide-react"
 import Image from "next/image"
@@ -117,27 +116,22 @@ export function Header() {
             </DropdownMenuContent>
           </DropdownMenu>
 
-          <Link href="#contacto" className={`text-sm text-gray-300 ${hoverColorClass} transition-colors`}>
-            Contacto
-          </Link>
-        </nav>
-
-        <div className="pr-4">
-          <Link
+          <a
             href="https://wa.me/5491234567890?text=Hola,%20me%20gustaría%20obtener%20más%20información"
             target="_blank"
             rel="noopener noreferrer"
+            className={`text-sm text-gray-300 ${hoverColorClass} transition-colors`}
           >
-            <Button className={`hidden md:flex rounded-3xl ${buttonBg} ${buttonHover} text-black`} size="sm">
-              Contactanos
-            </Button>
-          </Link>
-        </div>
+            Contacto
+          </a>
+        </nav>
 
         {/* Mobile Menu Button */}
-        <button className="md:hidden text-white pr-4" onClick={() => setIsMenuOpen(!isMenuOpen)}>
-          {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
-        </button>
+        <div className="pr-4 md:hidden">
+          <button className="text-white" onClick={() => setIsMenuOpen(!isMenuOpen)}>
+            {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
+          </button>
+        </div>
       </div>
 
       {isMenuOpen && (
@@ -191,22 +185,15 @@ export function Header() {
               </Link>
             </div>
 
-            <Link
-              href="#contacto"
+            <a
+              href="https://wa.me/5491234567890?text=Hola,%20me%20gustaría%20obtener%20más%20información"
+              target="_blank"
+              rel="noopener noreferrer"
               className={`text-sm text-gray-300 ${hoverColorClass} transition-colors`}
               onClick={() => setIsMenuOpen(false)}
             >
               Contacto
-            </Link>
-            <Link
-              href="https://wa.me/5491234567890?text=Hola,%20me%20gustaría%20obtener%20más%20información"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Button size="sm" className={`w-full ${buttonBg} ${buttonHover} text-black`}>
-                Contactanos
-              </Button>
-            </Link>
+            </a>
           </div>
         </nav>
       )}
