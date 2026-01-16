@@ -37,12 +37,14 @@ export function Header() {
       : isEuroenergiaPage || isServiciosPage
         ? "rgba(134,239,172,1)"
         : "rgba(11,190,240,1)"
-  const hoverColor =
+
+  const hoverColorClass =
     isHytterPage || isCabanasPage
-      ? "text-[rgba(251,180,18,1)]"
+      ? "hover:text-[rgba(251,180,18,1)]"
       : isEuroenergiaPage || isServiciosPage
-        ? "text-green-300"
-        : "text-cyan-400"
+        ? "hover:text-green-300"
+        : "hover:text-cyan-400"
+
   const buttonBg =
     isHytterPage || isCabanasPage
       ? "bg-[rgba(251,180,18,1)]"
@@ -76,20 +78,20 @@ export function Header() {
         </Link>
 
         <nav className="hidden md:flex items-center gap-8">
-          <Link href="/" className={`text-sm text-gray-300 hover:${hoverColor} transition-colors`}>
+          <Link href="/" className={`text-sm text-gray-300 ${hoverColorClass} transition-colors`}>
             Inicio
           </Link>
 
-          <Link href="/#nosotros" className={`text-sm text-gray-300 hover:${hoverColor} transition-colors`}>
+          <Link href="/#nosotros" className={`text-sm text-gray-300 ${hoverColorClass} transition-colors`}>
             Nosotros
           </Link>
 
           <DropdownMenu>
             <DropdownMenuTrigger
-              className={`flex items-center gap-1 text-sm text-gray-300 hover:${hoverColor} transition-colors outline-none`}
+              className={`flex items-center gap-1 text-sm text-gray-300 ${hoverColorClass} transition-colors outline-none`}
             >
-              Nuestras Marcas
-              <ChevronDown className="w-4 h-4" />
+              Especialidades<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down w-4 h-4"><path d="m6 9 6 6 6-6"></path></svg>
+              
             </DropdownMenuTrigger>
             <DropdownMenuContent className="bg-black/95 backdrop-blur-sm border-black text-white">
               <DropdownMenuItem asChild>
@@ -115,8 +117,8 @@ export function Header() {
             </DropdownMenuContent>
           </DropdownMenu>
 
-          <Link href="#contacto" className={`text-sm text-gray-300 hover:${hoverColor} transition-colors`}>
-            Contacto
+          <Link href="#contacto" className={`text-sm text-gray-300 ${hoverColorClass} transition-colors`}>
+            <br>
           </Link>
         </nav>
 
@@ -143,7 +145,7 @@ export function Header() {
           <div className="container mx-auto px-4 py-4 flex flex-col gap-4">
             <Link
               href="/"
-              className={`text-sm text-gray-300 hover:${hoverColor} transition-colors`}
+              className={`text-sm text-gray-300 ${hoverColorClass} transition-colors`}
               onClick={() => setIsMenuOpen(false)}
             >
               Inicio
@@ -151,7 +153,7 @@ export function Header() {
 
             <Link
               href="/#nosotros"
-              className={`text-sm text-gray-300 hover:${hoverColor} transition-colors`}
+              className={`text-sm text-gray-300 ${hoverColorClass} transition-colors`}
               onClick={() => setIsMenuOpen(false)}
             >
               Nosotros
@@ -161,28 +163,28 @@ export function Header() {
               <span className="text-sm text-gray-400 font-semibold">Nuestras Marcas:</span>
               <Link
                 href="/home-hytter"
-                className={`text-sm text-gray-300 hover:${hoverColor} transition-colors pl-2`}
+                className={`text-sm text-gray-300 ${hoverColorClass} transition-colors pl-2`}
                 onClick={() => setIsMenuOpen(false)}
               >
                 Hytter S.A.
               </Link>
               <Link
                 href="/cabanas"
-                className={`text-sm text-gray-300 hover:${hoverColor} transition-colors pl-2`}
+                className={`text-sm text-gray-300 ${hoverColorClass} transition-colors pl-2`}
                 onClick={() => setIsMenuOpen(false)}
               >
                 Cabañas
               </Link>
               <Link
                 href="/home-euroenergia"
-                className={`text-sm text-gray-300 hover:${hoverColor} transition-colors pl-2`}
+                className={`text-sm text-gray-300 ${hoverColorClass} transition-colors pl-2`}
                 onClick={() => setIsMenuOpen(false)}
               >
                 Euroenergia
               </Link>
               <Link
                 href="/servicios"
-                className={`text-sm text-gray-300 hover:${hoverColor} transition-colors pl-2`}
+                className={`text-sm text-gray-300 ${hoverColorClass} transition-colors pl-2`}
                 onClick={() => setIsMenuOpen(false)}
               >
                 Servicios
@@ -191,7 +193,7 @@ export function Header() {
 
             <Link
               href="#contacto"
-              className={`text-sm text-gray-300 hover:${hoverColor} transition-colors`}
+              className={`text-sm text-gray-300 ${hoverColorClass} transition-colors`}
               onClick={() => setIsMenuOpen(false)}
             >
               Contacto
