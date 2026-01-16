@@ -247,7 +247,7 @@ export default function CabanasPage() {
                     </div>
 
                     <Link
-                      href="https://wa.me/5491136098035?text=Hola,%20me%20interesa%20consultar%20por%20el%20modelo%20de%20cabaña"
+                      href={`https://wa.me/5491136098035?text=Hola,%20me%20interesa%20consultar%20por%20el%20${encodeURIComponent(model.name)}`}
                       target="_blank"
                       rel="noopener noreferrer"
                     >
