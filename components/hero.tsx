@@ -21,7 +21,7 @@ export function Hero() {
             Somos lo que hacemos para transformar lo que somos
           </h1>
           <p className="text-xl md:text-2xl mb-8 text-primary-foreground/90 text-pretty">
-            ofrecemos soluciones para la ingeniería. nos avalan mas de 15 años de experiencia
+            Ofrecemos soluciones para la ingeniería. Nos avalan mas de 15 años de experiencia
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="#especialidades">

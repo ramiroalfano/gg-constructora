@@ -26,9 +26,9 @@ export function Contact() {
                   <div>
                     <div className="font-bold text-xl mb-2">Dirección</div>
                     <div className="text-muted-foreground text-base leading-relaxed">
-                      Av. Construcción 123, Torre ProBuild
+                      Sarmiento 646
                       <br />
-                      Ciudad Capital, CP 12345
+                      CABA (SOLO CON CITA PREVIA
                     </div>
                   </div>
                 </div>
@@ -44,9 +44,8 @@ export function Contact() {
                   <div>
                     <div className="font-bold text-xl mb-2">Teléfono</div>
                     <div className="text-muted-foreground text-base leading-relaxed">
-                      +123 456 7890
+                      +54 9 11 36098035
                       <br />
-                      +123 456 7891
                     </div>
                   </div>
                 </div>
@@ -92,13 +91,7 @@ export function Contact() {
             </Card>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8 mt-8">
-            <Card className="shadow-lg md:col-span-2">
-              <CardContent className="p-8">
-                
-              </CardContent>
-            </Card>
-          </div>
+
         </div>
       </div>
     </section>
