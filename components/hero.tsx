@@ -30,7 +30,7 @@ export function Hero() {
                 <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </Button>
             </a>
-            <Link href="https://wa.me/5491234567890" target="_blank" rel="noopener noreferrer">
+            <Link href="https://wa.me/5491136098035" target="_blank" rel="noopener noreferrer">
               <Button
                 size="lg"
                 variant="outline"
