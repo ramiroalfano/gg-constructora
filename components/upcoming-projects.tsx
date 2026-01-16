@@ -34,15 +34,14 @@ export function UpcomingProjects() {
       title: "Servicios",
       location: "Soluciones Integrales",
       category: "Construcción",
-      description:
-        "Nuestros servicios de energia renovable.",
+      description: "Nuestros servicios de energia renovable.",
       image: "/images/be601da691b22ffb6e57dd9cb30dd719-20-281-29.jpg",
       href: "/servicios",
     },
   ]
 
   return (
-    <section id="futuros" className="py-24 bg-muted/30">
+    <section id="especialidades" className="py-24 bg-muted/30">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-balance">Nuestras Especialidades</h2>

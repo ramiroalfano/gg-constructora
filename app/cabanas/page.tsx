@@ -5,6 +5,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { TreePine, Mountain, Heart, Hammer, CheckCircle2, MessageCircle } from "lucide-react"
 import Image from "next/image"
+import Link from "next/link"
 
 export default function CabanasPage() {
   const features = [
@@ -245,10 +246,16 @@ export default function CabanasPage() {
                       </ul>
                     </div>
 
-                    <Button className="w-full bg-[rgba(251,180,18,1)] hover:bg-[rgba(251,180,18,0.8)] text-black flex items-center gap-2">
-                      <MessageCircle className="w-4 h-4" />
-                      Consultanos por modelo
-                    </Button>
+                    <Link
+                      href="https://wa.me/5491234567890?text=Hola,%20me%20interesa%20consultar%20por%20el%20modelo%20de%20cabaña"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <Button className="w-full bg-[rgba(251,180,18,1)] hover:bg-[rgba(251,180,18,0.8)] text-black flex items-center gap-2">
+                        <MessageCircle className="w-4 h-4" />
+                        Consultanos por modelo
+                      </Button>
+                    </Link>
                   </CardContent>
                 </div>
               </Card>
@@ -256,12 +263,18 @@ export default function CabanasPage() {
           </div>
 
           <div className="text-center mt-12">
-            <Button
-              size="lg"
-              className="bg-[rgba(251,180,18,1)] hover:bg-[rgba(251,180,18,0.8)] text-black rounded-full font-semibold"
+            <Link
+              href="https://wa.me/5491234567890?text=Hola,%20me%20interesa%20cotizar%20un%20proyecto"
+              target="_blank"
+              rel="noopener noreferrer"
             >
-              Cotizar Proyecto
-            </Button>
+              <Button
+                size="lg"
+                className="bg-[rgba(251,180,18,1)] hover:bg-[rgba(251,180,18,0.8)] text-black rounded-full font-semibold"
+              >
+                Cotizar Proyecto
+              </Button>
+            </Link>
           </div>
         </div>
       </section>

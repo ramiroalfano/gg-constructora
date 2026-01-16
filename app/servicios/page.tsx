@@ -5,6 +5,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Sun, Wind, Cable, Wrench, ParkingCircle, CheckCircle, MessageCircle } from "lucide-react"
 import Image from "next/image"
+import Link from "next/link"
 
 export default function ServiciosPage() {
   const mainServices = [
@@ -178,10 +179,12 @@ export default function ServiciosPage() {
                           <h3 className="text-xl font-bold">{service.title}</h3>
                         </div>
                         <p className="text-muted-foreground leading-relaxed mb-4">{service.description}</p>
-                        <Button className="bg-[#328251] hover:bg-[#27613f] text-white">
-                          <MessageCircle className="w-4 h-4 mr-2" />
-                          Contactanos
-                        </Button>
+                        <Link href="https://wa.me/5491234567890" target="_blank" rel="noopener noreferrer">
+                          <Button className="bg-[#328251] hover:bg-[#27613f] text-white">
+                            <MessageCircle className="w-4 h-4 mr-2" />
+                            Contactanos
+                          </Button>
+                        </Link>
                       </div>
                     </div>
                   </CardContent>
@@ -201,9 +204,11 @@ export default function ServiciosPage() {
               <p className="text-lg mb-8 max-w-2xl mx-auto opacity-90">
                 Contáctanos hoy y recibe una cotización personalizada para tu proyecto de energía renovable
               </p>
-              <Button size="lg" variant="outline" className="bg-white text-[#328251] hover:bg-gray-100 font-semibold">
-                Contactar Ahora
-              </Button>
+              <Link href="https://wa.me/5491234567890" target="_blank" rel="noopener noreferrer">
+                <Button size="lg" variant="outline" className="bg-white text-[#328251] hover:bg-gray-100 font-semibold">
+                  Contactar Ahora
+                </Button>
+              </Link>
             </CardContent>
           </Card>
         </div>

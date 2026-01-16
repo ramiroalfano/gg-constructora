@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button"
 import { ArrowRight } from "lucide-react"
+import Link from "next/link"
 
 export function Hero() {
   return (
@@ -16,22 +17,28 @@ export function Hero() {
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
-          <h1 className="text-5xl md:text-7xl font-bold mb-6 text-balance">Somos lo que hacemos para transformar lo que somos</h1>
+          <h1 className="text-5xl md:text-7xl font-bold mb-6 text-balance">
+            Somos lo que hacemos para transformar lo que somos
+          </h1>
           <p className="text-xl md:text-2xl mb-8 text-primary-foreground/90 text-pretty">
             ofrecemos soluciones para la ingeniería. nos avalan mas de 15 años de experiencia
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="group bg-cyan-500 hover:bg-cyan-600 text-black">
-              Ver Proyectos
-              <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-            </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              className="border-cyan-500 text-white hover:bg-cyan-500 hover:text-black bg-transparent"
-            >
-              Contactar
-            </Button>
+            <a href="#especialidades">
+              <Button size="lg" className="group bg-cyan-500 hover:bg-cyan-600 text-black">
+                Conocer nuestras especialidades
+                <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+              </Button>
+            </a>
+            <Link href="https://wa.me/5491234567890" target="_blank" rel="noopener noreferrer">
+              <Button
+                size="lg"
+                variant="outline"
+                className="border-cyan-500 text-white hover:bg-cyan-500 hover:text-black bg-transparent"
+              >
+                Contactar
+              </Button>
+            </Link>
           </div>
         </div>
       </div>

@@ -117,9 +117,11 @@ export function Header() {
         </nav>
 
         <div className="pr-4">
-          <Button className={`hidden md:flex rounded-3xl ${buttonBg} ${buttonHover} text-black`} size="sm">
-            Contactanos
-          </Button>
+          <Link href="https://wa.me/5491234567890" target="_blank" rel="noopener noreferrer">
+            <Button className={`hidden md:flex rounded-3xl ${buttonBg} ${buttonHover} text-black`} size="sm">
+              Contactanos
+            </Button>
+          </Link>
         </div>
 
         {/* Mobile Menu Button */}
@@ -178,9 +180,11 @@ export function Header() {
             >
               Contacto
             </Link>
-            <Button size="sm" className={`w-full ${buttonBg} ${buttonHover} text-black`}>
-              Contactanos
-            </Button>
+            <Link href="https://wa.me/5491234567890" target="_blank" rel="noopener noreferrer">
+              <Button size="sm" className={`w-full ${buttonBg} ${buttonHover} text-black`}>
+                Contactanos
+              </Button>
+            </Link>
           </div>
         </nav>
       )}
