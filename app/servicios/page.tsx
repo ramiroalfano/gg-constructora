@@ -204,7 +204,7 @@ export default function ServiciosPage() {
               <p className="text-lg mb-8 max-w-2xl mx-auto opacity-90">
                 Contáctanos hoy y recibe una cotización personalizada para tu proyecto de energía renovable
               </p>
-              <Link href="https://wa.me/5491234567890" target="_blank" rel="noopener noreferrer">
+              <Link href="https://wa.me/5491136098035" target="_blank" rel="noopener noreferrer">
                 <Button size="lg" variant="outline" className="bg-white text-[#328251] hover:bg-gray-100 font-semibold">
                   Contactar Ahora
                 </Button>

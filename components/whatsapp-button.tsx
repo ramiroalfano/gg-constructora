@@ -4,7 +4,7 @@ import { MessageCircle } from "lucide-react"
 
 export function WhatsAppButton() {
   // Reemplaza este número con el número de WhatsApp de la empresa (formato internacional sin + ni espacios)
-  const phoneNumber = "5491234567890"
+  const phoneNumber = "5491136098035"
   const message = "Hola, me gustaría solicitar información sobre sus servicios de construcción"
 
   const handleClick = () => {

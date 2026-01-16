@@ -247,7 +247,7 @@ export default function CabanasPage() {
                     </div>
 
                     <Link
-                      href="https://wa.me/5491234567890?text=Hola,%20me%20interesa%20consultar%20por%20el%20modelo%20de%20cabaña"
+                      href="https://wa.me/5491136098035?text=Hola,%20me%20interesa%20consultar%20por%20el%20modelo%20de%20cabaña"
                       target="_blank"
                       rel="noopener noreferrer"
                     >
@@ -264,7 +264,7 @@ export default function CabanasPage() {
 
           <div className="text-center mt-12">
             <Link
-              href="https://wa.me/5491234567890?text=Hola,%20me%20interesa%20cotizar%20un%20proyecto"
+              href="https://wa.me/5491136098035?text=Hola,%20me%20interesa%20cotizar%20un%20proyecto"
               target="_blank"
               rel="noopener noreferrer"
             >

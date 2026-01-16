@@ -4,7 +4,7 @@ import { MessageCircle } from "lucide-react"
 
 export function WhatsAppButtonHytter() {
   // Número de WhatsApp específico para Hytter (formato internacional sin + ni espacios)
-  const phoneNumber = "5491234567891"
+  const phoneNumber = "5491136098035"
   const message = "Hola, me gustaría solicitar información sobre las cabañas escandinavas Hytter"
 
   const handleClick = () => {

@@ -166,7 +166,7 @@ export default function HomeEuroenergiaPage() {
                   rel="noopener noreferrer"
                   className="text-muted-foreground hover:text-green-400 transition-colors"
                 >
-                  +54 9 11 3609-8035
+                  +5491136098035
                 </a>
               </CardContent>
             </Card>

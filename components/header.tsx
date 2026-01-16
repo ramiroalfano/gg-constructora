@@ -117,7 +117,7 @@ export function Header() {
           </DropdownMenu>
 
           <a
-            href="https://wa.me/5491234567890?text=Hola,%20me%20gustaría%20obtener%20más%20información"
+            href="https://wa.me/5491136098035?text=Hola,%20me%20gustaría%20obtener%20más%20información"
             target="_blank"
             rel="noopener noreferrer"
             className={`text-sm text-gray-300 ${hoverColorClass} transition-colors`}
@@ -186,7 +186,7 @@ export function Header() {
             </div>
 
             <a
-              href="https://wa.me/5491234567890?text=Hola,%20me%20gustaría%20obtener%20más%20información"
+              href="https://wa.me/5491136098035?text=Hola,%20me%20gustaría%20obtener%20más%20información"
               target="_blank"
               rel="noopener noreferrer"
               className={`text-sm text-gray-300 ${hoverColorClass} transition-colors`}
