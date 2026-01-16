@@ -40,7 +40,7 @@ export function Footer({ variant = "guadalupe" }: FooterProps) {
             <h4 className="font-semibold mb-4">Empresa</h4>
             <ul className="space-y-2 text-sm text-primary-foreground/80">
               <li>
-                <a href="#nosotros" className="hover:text-primary-foreground transition-colors">
+                <a href="/#nosotros" className="hover:text-primary-foreground transition-colors">
                   Nosotros
                 </a>
               </li>
